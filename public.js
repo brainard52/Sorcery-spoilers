@@ -1,94 +1,67 @@
 "use strict";
 const $ = id => document.getElementById(id);
-const el = (tag, text, cls) => { const n = document.createElement(tag); if (text !== undefined) n.textContent = text; if (cls) n.className = cls; return n; };
-let catalog, images, releasedSets;
-const removedFields = new Set(["category","collector_number","copyright","copyright_year"]);
-const view = document.body.dataset.view === "archive" ? "archive" : "current";
-function isSite(card) { return card.fields.type?.trim().toLowerCase() === "site"; }
-function imageNode(image, alt, site = false) {
-  const frame = el("span",undefined,`card-image${site ? " site-image" : ""}`);
-  const node = el("img"); node.src = image.url; node.alt = alt; node.loading = "lazy";
-  frame.append(node); return frame;
+const el = (tag,text,cls) => { const n=document.createElement(tag); if(text!==undefined)n.textContent=text; if(cls)n.className=cls; return n; };
+const symbols={earth:"🜃",fire:"🜂",water:"🜄",air:"🜁"};
+const removedFields=new Set(["category","collector_number","copyright","copyright_year"]);
+const view=document.body.dataset.view==="archive"?"archive":"current";
+let catalog,images,releasedSets,selectedCard,imageIndex=0,previousScroll=0,previousFocus;
+const known=v=>v!==null&&v!==undefined&&v!=="";
+const label=k=>k.replaceAll("_"," ").replace(/^./,c=>c.toUpperCase());
+function isSite(card){return card.fields.type?.trim().toLowerCase()==="site";}
+function fitImage(frame){
+ const image=frame.querySelector("img");if(!image?.naturalWidth||!frame.clientWidth||!frame.clientHeight)return;
+ const site=frame.classList.contains("site-image"),w=site?image.naturalHeight:image.naturalWidth,h=site?image.naturalWidth:image.naturalHeight;
+ const scale=Math.min((frame.clientWidth-16)/w,(frame.clientHeight-16)/h);
+ image.style.width=`${image.naturalWidth*scale}px`;image.style.height=`${image.naturalHeight*scale}px`;image.style.transform=`translate(-50%,-50%) rotate(${site?90:0}deg)`;
 }
-function fieldsNode(fields) {
-  const dl = el("dl", undefined, "printed-fields");
-  for (const [key, value] of Object.entries(fields)) {
-    if (key === "back" || removedFields.has(key) || key === "additional_fields" || !value) continue;
-    dl.append(el("dt", key.replaceAll("_", " ")), el("dd", value));
-  }
-  for (const [key, value] of Object.entries(fields.additional_fields || {})) if (value) dl.append(el("dt", key), el("dd", value));
-  return dl;
+function fitImages(){document.querySelectorAll(".card-image").forEach(fitImage);}
+window.addEventListener("resize",fitImages);
+function imageNode(image,alt,site=false){const frame=el("span",undefined,`card-image${site?" site-image":""}`),node=el("img");node.src=image.url;node.alt=alt;node.loading="lazy";node.addEventListener("load",()=>fitImage(frame));frame.append(node);return frame;}
+function metrics(fields){
+ const out=el("div",undefined,"card-metrics");
+ for(const key of ["cost","power","earth","fire","water","air"]){if(!known(fields[key]))continue;const item=el("span",undefined,`metric ${key}`);item.setAttribute("aria-label",`${label(key)} ${fields[key]}`);if(symbols[key]){const symbol=el("span",symbols[key],"element-symbol");symbol.setAttribute("aria-hidden","true");item.append(symbol);}item.append(el("span",label(key),"metric-label"),el("strong",fields[key]));out.append(item);}
+ return out;
 }
-function openCard(card) {
-  const title = card.fields.name || "Unnamed card";
-  $("detail-content").replaceChildren(el("p", card.fields.set || "No set", "muted small"), el("h2", title));
-  const gallery = el("div", undefined, "detail-images");
-  for (const id of card.image_ids) {
-    const a = el("a"); a.href = images[id].url; a.target = "_blank"; a.rel = "noopener";
-    if (isSite(card)) a.className = "site-asset";
-    a.append(imageNode(images[id], title, isSite(card))); gallery.append(a);
-  }
-  $("detail-content").append(gallery, fieldsNode(card.fields));
-  if (card.fields.back) $("detail-content").append(el("h3", "Reverse face"), fieldsNode(card.fields.back));
-  $("detail").showModal();
+function fieldsNode(fields){
+ const dl=el("dl",undefined,"printed-fields"),omitted=new Set(["name","set","rules","cost","power","earth","fire","water","air","back","additional_fields"]);
+ for(const [key,value]of Object.entries(fields)){if(omitted.has(key)||removedFields.has(key)||!known(value))continue;const row=el("div",undefined,["typeline","flavor","other_text"].includes(key)?"wide":"");row.append(el("dt",label(key)),el("dd",value));dl.append(row);}
+ for(const [key,value]of Object.entries(fields.additional_fields||{})){if(!known(value)||removedFields.has(key.toLowerCase().replaceAll(" ","_")))continue;const row=el("div");row.append(el("dt",key),el("dd",value));dl.append(row);}return dl;
 }
-function inView(card) { return releasedSets.has(card.fields.set) === (view === "archive"); }
-function updateView() {
-  if (!catalog) return;
-  const scoped = catalog.cards.filter(inView);
-  for (const key of ["set", "type"]) {
-    const previous = $(key).value;
-    $(key).replaceChildren(new Option(key === "set" ? "All sets" : "All types", ""));
-    for (const value of [...new Set(scoped.map(c => c.fields[key]).filter(Boolean))].sort()) $(key).add(new Option(value, value));
-    if ([...$(key).options].some(o => o.value === previous)) $(key).value = previous;
-  }
-  render();
+function discussionLink(card){if(typeof card.discussion_url!=="string"||!/^https:\/\/discord\.com\/channels\/[1-9]\d{0,19}\/[1-9]\d{0,19}$/.test(card.discussion_url))return null;const link=el("a","Forum discussion","discussion-link");link.href=card.discussion_url;link.target="_blank";link.rel="noopener";return link;}
+function renderGallery(){
+ const card=selectedCard,title=card.fields.name||"Unnamed card",total=card.image_ids.length;
+ $("detail-image").replaceChildren();$("image-thumbnails").replaceChildren();if(total)$("detail-image").append(imageNode(images[card.image_ids[imageIndex]],title,isSite(card)));
+ $("image-position").textContent=total?`Image ${imageIndex+1} of ${total}`:"No images";$("open-original").hidden=!total;if(total)$("open-original").href=images[card.image_ids[imageIndex]].url;
+ $("image-previous").disabled=imageIndex===0;$("image-next").disabled=imageIndex>=total-1;$("image-controls").hidden=total<=1;
+ if(total>1)for(const[index,id]of card.image_ids.entries()){const button=el("button",undefined,"image-thumbnail");button.type="button";button.setAttribute("aria-label",`View image ${index+1}`);button.setAttribute("aria-pressed",String(index===imageIndex));button.append(imageNode(images[id],`Image ${index+1}`,isSite(card)));button.addEventListener("click",()=>{imageIndex=index;renderGallery();});$("image-thumbnails").append(button);}requestAnimationFrame(fitImages);
 }
-function render() {
-  const query = $("search").value.toLowerCase(), set = $("set").value, type = $("type").value;
-  const cards = catalog.cards.filter(c => inView(c) && (!set || c.fields.set === set) && (!type || c.fields.type === type) && `${c.fields.name || "Unnamed card"} ${JSON.stringify(c.fields)}`.toLowerCase().includes(query));
-  $("cards").replaceChildren();
-  const groups = new Map();
-  for (const card of cards) {
-    const name = card.fields.set || "";
-    if (!groups.has(name)) groups.set(name, []);
-    groups.get(name).push(card);
-  }
-  for (const [setName, entries] of [...groups].sort(([a], [b]) => a.localeCompare(b))) {
-    const archived = view === "archive";
-    const group = el("section", undefined, "set-group"), grid = el(archived ? "ul" : "div", undefined, archived ? "archive-list" : "public-grid");
-    group.append(el("h2", setName || "No set", "set-heading"), grid);
-    if (archived) entries.sort((a,b) => (a.fields.name || "Unnamed card").localeCompare(b.fields.name || "Unnamed card"));
-    $("cards").append(group);
-    for (const card of entries) {
-      const button = el("button", undefined, archived ? "public-card archive-card" : "public-card"); const face = el("div", undefined, `card-face${isSite(card) ? " site-face" : ""}`);
-      const title = card.fields.name || "Unnamed card";
-      if (card.image_ids.length) face.append(imageNode(images[card.image_ids[0]], title, isSite(card)));
-      else face.append(el("span", "No image"));
-      const meta = el("div", undefined, "card-meta");
-      if (archived) meta.append(el("h3",title),el("p",[card.fields.type,card.fields.rarity].filter(Boolean).join(" · ")));
-      else meta.append(el("small", [card.fields.set, card.fields.rarity].filter(Boolean).join(" · ") || "No set"), el("h3", title), el("p", card.fields.typeline || card.fields.type || ""), el("small", `${card.image_ids.length} ${card.image_ids.length === 1 ? "image" : "images"}`));
-      button.append(face, meta); button.addEventListener("click", () => openCard(card));
-      if (archived) { const item = el("li"); item.append(button); grid.append(item); } else grid.append(button);
-    }
-  }
-  $("result-count").textContent = `${cards.length} ${cards.length === 1 ? "spoiler" : "spoilers"}`;
-  $("empty").hidden = cards.length > 0;
-  $("empty").textContent = !catalog.cards.some(inView) ? view === "archive" ? "No archived spoilers yet." : "No current spoilers yet." : "No spoilers match.";
+function openCard(card){
+ selectedCard=card;imageIndex=0;previousFocus=document.activeElement;previousScroll=window.scrollY;
+ $("detail-title").textContent=card.fields.name||"Unnamed card";$("detail-set").textContent=card.fields.set||"No set";
+ const gallery=el("section",undefined,"detail-gallery"),top=el("div",undefined,"gallery-heading"),count=el("strong"),original=el("a","Open original");count.id="image-position";count.setAttribute("role","status");original.id="open-original";original.target="_blank";original.rel="noopener";top.append(count,original);
+ const image=el("div",undefined,"detail-images");image.id="detail-image";const controls=el("div",undefined,"image-controls");controls.id="image-controls";
+ const previous=el("button","Previous"),next=el("button","Next");previous.id="image-previous";next.id="image-next";previous.addEventListener("click",()=>{if(imageIndex>0){imageIndex--;renderGallery();}});next.addEventListener("click",()=>{if(imageIndex<card.image_ids.length-1){imageIndex++;renderGallery();}});controls.append(previous,el("span","Use left and right keys"),next);
+ const thumbnails=el("div",undefined,"image-thumbnails");thumbnails.id="image-thumbnails";thumbnails.setAttribute("aria-label","Card images");gallery.append(top,image,controls,thumbnails);
+ const details=el("section",undefined,"detail-fields");details.append(metrics(card.fields),el("p",card.fields.rules||"Rules not recorded","detail-rules"),fieldsNode(card.fields));if(card.fields.back)details.append(el("h3",card.fields.back.name||"Reverse face"),metrics(card.fields.back),el("p",card.fields.back.rules||"","detail-rules"),fieldsNode(card.fields.back));const link=discussionLink(card);if(link)details.append(link);
+ $("detail-content").replaceChildren(gallery,details);renderGallery();document.body.style.position="fixed";document.body.style.top=`-${previousScroll}px`;document.body.style.width="100%";$("detail").showModal();$("detail").scrollTop=0;requestAnimationFrame(fitImages);
 }
-async function main() {
-  const response = await fetch("catalog.json"); if (!response.ok) throw new Error("Could not load cards.");
-  catalog = await response.json(); if (catalog.schema_version !== 1) throw new Error("This catalog version is not supported.");
-  images = Object.fromEntries(catalog.images.map(im => [im.id, im]));
-  releasedSets = new Set((catalog.sets || []).filter(s => s.released).map(s => s.name));
-  const scoped = catalog.cards.filter(inView), count = new Set(scoped.map(c => c.fields.set)).size;
-  $("stats").textContent = `${scoped.length} ${scoped.length === 1 ? "spoiler" : "spoilers"} · ${count} ${count === 1 ? "set" : "sets"}`;
-  for (const id of ["search", "set", "type"]) $(id).addEventListener("input", render);
-  updateView();
+function inView(card){return releasedSets.has(card.fields.set)===(view==="archive");}
+function updateView(){
+ if(!catalog)return;const scoped=catalog.cards.filter(inView);
+ for(const key of["set","type"]){const previous=$(key).value;$(key).replaceChildren(new Option(key==="set"?"All sets":"All types",""));for(const value of[...new Set(scoped.map(c=>c.fields[key]).filter(Boolean))].sort())$(key).add(new Option(value,value));if([...$(key).options].some(o=>o.value===previous))$(key).value=previous;}render();
 }
-// Keep previously shared archive bookmarks working with the separate page.
-if (view === "current" && location.hash === "#archive") location.replace("archive.html");
-window.addEventListener("hashchange",() => { if (view === "current" && location.hash === "#archive") location.replace("archive.html"); });
-$("close-detail").addEventListener("click", () => $("detail").close());
-$("detail").addEventListener("click", event => { if (event.target === $("detail")) { const r = $("detail").getBoundingClientRect(); if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) $("detail").close(); } });
-main().catch(error => { $("stats").textContent = error.message; $("cards").replaceChildren(el("p", error.message, "error")); });
+function render(){
+ const query=$("search").value.toLowerCase(),set=$("set").value,type=$("type").value,cards=catalog.cards.filter(c=>inView(c)&&(!set||c.fields.set===set)&&(!type||c.fields.type===type)&&`${c.fields.name||"Unnamed card"} ${JSON.stringify(c.fields)}`.toLowerCase().includes(query));
+ $("cards").replaceChildren();const groups=new Map();for(const card of cards){const name=card.fields.set||"";if(!groups.has(name))groups.set(name,[]);groups.get(name).push(card);}
+ for(const[setName,entries]of[...groups].sort(([a],[b])=>a.localeCompare(b))){const archived=view==="archive",group=el("section",undefined,"set-group"),grid=el(archived?"ul":"div",undefined,archived?"archive-list":"public-grid");group.append(el("h2",setName||"No set","set-heading"),grid);$("cards").append(group);
+  for(const card of entries.sort((a,b)=>(a.fields.name||"Unnamed card").localeCompare(b.fields.name||"Unnamed card"))){const entry=el("article",undefined,archived?"public-card archive-card":"public-card"),button=el("button",undefined,"card-open"),face=el("div",undefined,`card-face${isSite(card)?" site-face":""}`),title=card.fields.name||"Unnamed card";button.type="button";button.setAttribute("aria-label",`View ${title}`);if(card.image_ids.length)face.append(imageNode(images[card.image_ids[0]],title,isSite(card)));else face.append(el("span","No image"));const meta=el("div",undefined,"card-meta");meta.append(el("h3",title),el("p",card.fields.set||"No set","card-set"),el("p",[card.fields.type,card.fields.rarity].filter(Boolean).join(" · ")||"Type not recorded","card-type"));if(!archived)meta.append(metrics(card.fields),el("p",card.fields.rules||"Rules not recorded",`card-rules${card.fields.rules?"":" unknown"}`));button.append(face,meta);button.addEventListener("click",()=>openCard(card));entry.append(button);const footer=el("div",undefined,"card-footer");footer.append(el("span",`${card.image_ids.length} ${card.image_ids.length===1?"image":"images"}`));const link=discussionLink(card);if(link)footer.append(link);entry.append(footer);if(archived){const li=el("li");li.append(entry);grid.append(li);}else grid.append(entry);}
+ }
+ $("result-count").textContent=`${cards.length} ${cards.length===1?"spoiler":"spoilers"}`;$("empty").hidden=cards.length>0;$("empty").textContent=!catalog.cards.some(inView)?view==="archive"?"No archived spoilers yet.":"No current spoilers yet.":"No spoilers match.";requestAnimationFrame(fitImages);
+}
+async function main(){const response=await fetch("catalog.json");if(!response.ok)throw new Error("Could not load cards.");catalog=await response.json();if(catalog.schema_version!==1)throw new Error("This catalog version is not supported.");images=Object.fromEntries(catalog.images.map(im=>[im.id,im]));releasedSets=new Set((catalog.sets||[]).filter(s=>s.released).map(s=>s.name));const scoped=catalog.cards.filter(inView),count=new Set(scoped.map(c=>c.fields.set)).size;$("stats").textContent=`${scoped.length} ${scoped.length===1?"spoiler":"spoilers"} · ${count} ${count===1?"set":"sets"}`;for(const id of["search","set","type"])$(id).addEventListener("input",render);updateView();}
+if(view==="current"&&location.hash==="#archive")location.replace("archive.html");window.addEventListener("hashchange",()=>{if(view==="current"&&location.hash==="#archive")location.replace("archive.html");});
+$("close-detail").addEventListener("click",()=>$("detail").close());
+$("detail").addEventListener("close",()=>{document.body.style.position="";document.body.style.top="";document.body.style.width="";window.scrollTo(0,previousScroll);previousFocus?.focus({preventScroll:true});});
+$("detail").addEventListener("keydown",event=>{if(event.key==="ArrowLeft"&&imageIndex>0){event.preventDefault();imageIndex--;renderGallery();}if(event.key==="ArrowRight"&&imageIndex<selectedCard.image_ids.length-1){event.preventDefault();imageIndex++;renderGallery();}});
+$("detail").addEventListener("click",event=>{if(event.target===$("detail")){const r=$("detail").getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)$("detail").close();}});
+main().catch(error=>{$("stats").textContent=error.message;$("cards").replaceChildren(el("p",error.message,"error"));});

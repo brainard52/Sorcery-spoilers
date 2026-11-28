@@ -13,3 +13,5 @@
 .image-panel.is-floating::before,.image-panel.is-floating::after{content:"";position:absolute;left:0;right:0}.image-panel.is-floating::before{bottom:100%;height:12px;background:var(--bg)}.image-panel.is-floating::after{top:100%;height:1px;background:var(--panel)}
 
 .public nav a[aria-current=page]{font-weight:650;color:var(--ink);text-decoration:none}.archive-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}.archive-card.public-card{width:100%;flex-direction:row;align-items:center;gap:16px}.archive-card .card-face{width:64px;flex:0 0 64px}.archive-card .card-meta{padding:0;min-width:0}.archive-card .card-meta h3{font-size:15px;margin:0 0 5px;overflow-wrap:anywhere}.archive-card .card-meta p{margin:0}
+
+.element-symbol{font-family:"Noto Sans Symbols 2","Noto Sans Symbols","Segoe UI Symbol",serif;font-size:1.2em}.submission-fill{padding:12px;border:1px solid #cad3df;border-radius:4px}.submission-fill>label{display:grid;gap:6px;margin:12px 0}.submission-fill>select{width:auto;max-width:100%;margin-right:6px}.submission-fill>button{margin:6px 6px 0 0}
