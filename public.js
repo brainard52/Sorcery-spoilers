@@ -35,7 +35,6 @@ function openCard(card) {
 function inView(card) { return releasedSets.has(card.fields.set) === (view === "archive"); }
 function updateView() {
   if (!catalog) return;
-  $("collection-title").textContent = view === "archive" ? "Archive" : "Current spoilers";
   const scoped = catalog.cards.filter(inView);
   for (const key of ["set", "type"]) {
     const previous = $(key).value;
