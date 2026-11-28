@@ -29,6 +29,7 @@ jobs:
           set -eu
           mkdir _site
           cp index.html archive.html public.js public.css style.css catalog.json .nojekyll _site/
+          cp -R review _site/
           if [ -f CNAME ]; then cp CNAME _site/; fi
           if [ -d assets ]; then cp -R assets _site/; fi
       - name: Upload website
