@@ -24,7 +24,7 @@ function metrics(fields){
 }
 function fieldsNode(fields){
  const dl=el("dl",undefined,"printed-fields"),omitted=new Set(["name","set","rules","cost","power","earth","fire","water","air","back","additional_fields"]);
- for(const [key,value]of Object.entries(fields)){if(omitted.has(key)||removedFields.has(key)||!known(value))continue;const row=el("div",undefined,["typeline","flavor","other_text"].includes(key)?"wide":"");row.append(el("dt",label(key)),el("dd",value));dl.append(row);}
+ for(const [key,value]of Object.entries(fields)){if(omitted.has(key)||removedFields.has(key)||!known(value))continue;if(key==="timestamp"&&!fields.source)continue;const row=el("div",undefined,["typeline","flavor","other_text","source"].includes(key)?"wide":""),dd=el("dd");if(key==="source"){try{const url=new URL(value);if(!["http:","https:"].includes(url.protocol))continue;const link=el("a",value);link.href=url.href;link.target="_blank";link.rel="noopener noreferrer";dd.append(link);}catch{continue;}}else dd.textContent=value;row.append(el("dt",key==="timestamp"?"Timestamp (seconds)":label(key)),dd);dl.append(row);}
  for(const [key,value]of Object.entries(fields.additional_fields||{})){if(!known(value)||removedFields.has(key.toLowerCase().replaceAll(" ","_")))continue;const row=el("div");row.append(el("dt",key),el("dd",value));dl.append(row);}return dl;
 }
 function discussionLink(card){if(typeof card.discussion_url!=="string"||!/^https:\/\/discord\.com\/channels\/[1-9]\d{0,19}\/[1-9]\d{0,19}$/.test(card.discussion_url))return null;const link=el("a","Forum discussion","discussion-link");link.href=card.discussion_url;link.target="_blank";link.rel="noopener";return link;}

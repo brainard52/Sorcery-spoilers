@@ -3,6 +3,34 @@
     {
       "fields": {
         "additional_fields": {},
+        "air": null,
+        "artist": null,
+        "attack": null,
+        "cost": "3",
+        "defense": null,
+        "earth": null,
+        "fire": null,
+        "flavor": null,
+        "life": null,
+        "name": "Broadside",
+        "other_text": null,
+        "power": null,
+        "rarity": null,
+        "rules": null,
+        "set": "Baldassare's Travels",
+        "subtypes": null,
+        "type": null,
+        "typeline": null,
+        "water": "1"
+      },
+      "id": "0d8e3be7-eca6-41d5-9189-2c30c1c78e78",
+      "image_ids": [
+        "c49fdce9bcc64925f1daaa298eee8cc71393e66460e78ead18ca45916b072830.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
         "air": "1",
         "artist": null,
         "attack": null,
@@ -57,6 +85,35 @@
       "image_ids": [
         "2f30e4ac2490729a75d08e037ebd581cbd8797f631f80293ed28ebf666d4cb73.png",
         "ae6ce23aa1faa19ab6213f79e08ab8b1acb370a4e69da64006de367fb171ed68.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1576381361646870648",
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "artist": "Ralph Horsley",
+        "attack": null,
+        "cost": "?",
+        "defense": null,
+        "earth": null,
+        "fire": "?",
+        "flavor": null,
+        "life": null,
+        "name": "Loot Goblin",
+        "other_text": null,
+        "power": "1",
+        "rarity": "Elite",
+        "rules": "Genesis -> Takes five steps of your opponent's choice, leaving a trail of Treasure tokens behind.",
+        "set": "Baldassare's Travels",
+        "subtypes": "Fae",
+        "type": "Minion",
+        "typeline": "An Elite Fae double-scoots, triple-shoots",
+        "water": null
+      },
+      "id": "5e18a3a6-d857-4b10-b7e0-9167f3839ec3",
+      "image_ids": [
+        "83016e00ee8307aaac01eb63e3b15cc920e4f51dd0812885f92bd96487a70dfd.png"
       ]
     },
     {
@@ -120,6 +177,34 @@
     {
       "fields": {
         "additional_fields": {},
+        "air": null,
+        "artist": "Doug Kovacs",
+        "attack": null,
+        "cost": "2",
+        "defense": null,
+        "earth": null,
+        "fire": null,
+        "flavor": "Genesis -> May deal 1 damage to an adjacent minion, disabling it until your next turn.",
+        "life": null,
+        "name": "Poison Dart Frogs",
+        "other_text": null,
+        "power": null,
+        "rarity": "Exceptional",
+        "rules": null,
+        "set": "Baldassare's Travels",
+        "subtypes": "Beast",
+        "type": "Minion",
+        "typeline": "Exceptional Beasts of puff puff paralysis.",
+        "water": "1"
+      },
+      "id": "aec2e922-87e2-4c23-90bb-cdf814e320ad",
+      "image_ids": [
+        "a1dc00ce559a8578dbae2010bf164aff22e42108e6e6bb0fc2945f52bf46abba.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
         "air": "1",
         "artist": "Juan Machuca",
         "attack": null,
@@ -143,6 +228,37 @@
       "id": "c66e34a9-634c-40b6-a2f2-a10e88ab2204",
       "image_ids": [
         "a2ebc2d821d5dfb78613af5ba625e5be2f07a03cce072eb27a066b58f31245db.jpg"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "artist": null,
+        "attack": null,
+        "cost": "5",
+        "defense": null,
+        "earth": null,
+        "fire": "2",
+        "flavor": null,
+        "life": null,
+        "name": "Yahoo???",
+        "other_text": null,
+        "power": null,
+        "rarity": "Ordinary",
+        "rules": null,
+        "set": "Baldassare's Travels",
+        "subtypes": "Fae",
+        "type": "Minion",
+        "typeline": "Ordinary Fae move at the jingle of coins.",
+        "water": null
+      },
+      "id": "cfe02657-0b88-4b96-af16-d9d134779f4b",
+      "image_ids": [
+        "7b848ddc8a4c686cc495e89d0ac021e895fa1cbc17e099d32a705d8ddcba071b.png",
+        "6938f83663383e16486fba37cca9c4773a0a64a414b3cedc60a04315e1072eb8.png",
+        "2d5a701cba5276acdb46823bdcb564b43ad3f326ac9aa509ebf10e00c3b154ff.png",
+        "4845b2b1e82171f79d5e7847edaa7841c53a758b90de0273185de49b91070863.png"
       ]
     },
     {
@@ -207,6 +323,34 @@
         "air": null,
         "artist": null,
         "attack": null,
+        "cost": null,
+        "defense": null,
+        "earth": null,
+        "fire": null,
+        "flavor": null,
+        "life": null,
+        "name": "Last Bastion of Albespine",
+        "other_text": null,
+        "power": null,
+        "rarity": null,
+        "rules": null,
+        "set": "Baldassare's Travels",
+        "subtypes": null,
+        "type": null,
+        "typeline": null,
+        "water": null
+      },
+      "id": "f0d60156-183d-40ee-9f6b-79b48ea02c1b",
+      "image_ids": [
+        "2edb38aff509c81ae4a1ed68bb090a348aa98a80a48c4b635cdb607109e51e57.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "artist": null,
+        "attack": null,
         "cost": "5",
         "defense": null,
         "earth": null,
@@ -258,6 +402,14 @@
       "url": "assets/2c9b769aa518182dba8a21dd6529c4764b0653068fd1f5e1024393692222bd26.png"
     },
     {
+      "id": "2d5a701cba5276acdb46823bdcb564b43ad3f326ac9aa509ebf10e00c3b154ff.png",
+      "url": "assets/2d5a701cba5276acdb46823bdcb564b43ad3f326ac9aa509ebf10e00c3b154ff.png"
+    },
+    {
+      "id": "2edb38aff509c81ae4a1ed68bb090a348aa98a80a48c4b635cdb607109e51e57.png",
+      "url": "assets/2edb38aff509c81ae4a1ed68bb090a348aa98a80a48c4b635cdb607109e51e57.png"
+    },
+    {
       "id": "2f30e4ac2490729a75d08e037ebd581cbd8797f631f80293ed28ebf666d4cb73.png",
       "url": "assets/2f30e4ac2490729a75d08e037ebd581cbd8797f631f80293ed28ebf666d4cb73.png"
     },
@@ -274,12 +426,20 @@
       "url": "assets/48189ee01869d188e5bbb6c4ebe329468765c0419ee958e36e09e58259510689.png"
     },
     {
+      "id": "4845b2b1e82171f79d5e7847edaa7841c53a758b90de0273185de49b91070863.png",
+      "url": "assets/4845b2b1e82171f79d5e7847edaa7841c53a758b90de0273185de49b91070863.png"
+    },
+    {
       "id": "5b062c5247bebab40c84731909408ce3c06e8412ad61280ada367f710043e08b.png",
       "url": "assets/5b062c5247bebab40c84731909408ce3c06e8412ad61280ada367f710043e08b.png"
     },
     {
       "id": "5db83795ddd9b46527983249f537a9ee0b022904e81802b7bca0cb06b9dd809e.png",
       "url": "assets/5db83795ddd9b46527983249f537a9ee0b022904e81802b7bca0cb06b9dd809e.png"
+    },
+    {
+      "id": "6938f83663383e16486fba37cca9c4773a0a64a414b3cedc60a04315e1072eb8.png",
+      "url": "assets/6938f83663383e16486fba37cca9c4773a0a64a414b3cedc60a04315e1072eb8.png"
     },
     {
       "id": "7000762ce1aff44e8eeadffcfc0a342199f1e6ddc9368b4b8ae18d95760c2afc.png",
@@ -292,6 +452,18 @@
     {
       "id": "79f1336b98c0a4662b237e4bdb3e85952691ecb45029574f259fb005bea20a46.png",
       "url": "assets/79f1336b98c0a4662b237e4bdb3e85952691ecb45029574f259fb005bea20a46.png"
+    },
+    {
+      "id": "7b848ddc8a4c686cc495e89d0ac021e895fa1cbc17e099d32a705d8ddcba071b.png",
+      "url": "assets/7b848ddc8a4c686cc495e89d0ac021e895fa1cbc17e099d32a705d8ddcba071b.png"
+    },
+    {
+      "id": "83016e00ee8307aaac01eb63e3b15cc920e4f51dd0812885f92bd96487a70dfd.png",
+      "url": "assets/83016e00ee8307aaac01eb63e3b15cc920e4f51dd0812885f92bd96487a70dfd.png"
+    },
+    {
+      "id": "a1dc00ce559a8578dbae2010bf164aff22e42108e6e6bb0fc2945f52bf46abba.png",
+      "url": "assets/a1dc00ce559a8578dbae2010bf164aff22e42108e6e6bb0fc2945f52bf46abba.png"
     },
     {
       "id": "a2ebc2d821d5dfb78613af5ba625e5be2f07a03cce072eb27a066b58f31245db.jpg",
@@ -308,6 +480,10 @@
     {
       "id": "b7bc44df34d69eb2c3c12bad0aac3b0e7c3493a69a065381c1a03d1989bb65d0.png",
       "url": "assets/b7bc44df34d69eb2c3c12bad0aac3b0e7c3493a69a065381c1a03d1989bb65d0.png"
+    },
+    {
+      "id": "c49fdce9bcc64925f1daaa298eee8cc71393e66460e78ead18ca45916b072830.png",
+      "url": "assets/c49fdce9bcc64925f1daaa298eee8cc71393e66460e78ead18ca45916b072830.png"
     },
     {
       "id": "d482eb512b2257694a26052d516fffe0a3732a2c0da9400a8886c7e01f9821df.jpg",
