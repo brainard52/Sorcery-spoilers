@@ -7,16 +7,16 @@ const view=document.body.dataset.view==="archive"?"archive":"current";
 let catalog,images,releasedSets,selectedCard,imageIndex=0,previousScroll=0,previousFocus;
 const known=v=>v!==null&&v!==undefined&&v!=="";
 const label=k=>k.replaceAll("_"," ").replace(/^./,c=>c.toUpperCase());
-function isSite(card){return card.fields.type?.trim().toLowerCase()==="site";}
+function rotationFor(card,id){return card.image_rotations?.[id] || 0;}
 function fitImage(frame){
  const image=frame.querySelector("img");if(!image?.naturalWidth||!frame.clientWidth||!frame.clientHeight)return;
- const site=frame.classList.contains("site-image"),w=site?image.naturalHeight:image.naturalWidth,h=site?image.naturalWidth:image.naturalHeight;
+ const angle=Number(frame.dataset.rotation||0),sideways=angle%180!==0,w=sideways?image.naturalHeight:image.naturalWidth,h=sideways?image.naturalWidth:image.naturalHeight;
  const scale=Math.min((frame.clientWidth-16)/w,(frame.clientHeight-16)/h);
- image.style.width=`${image.naturalWidth*scale}px`;image.style.height=`${image.naturalHeight*scale}px`;image.style.transform=`translate(-50%,-50%) rotate(${site?90:0}deg)`;
+ image.style.width=`${image.naturalWidth*scale}px`;image.style.height=`${image.naturalHeight*scale}px`;image.style.transform=`translate(-50%,-50%) rotate(${angle}deg)`;
 }
 function fitImages(){document.querySelectorAll(".card-image").forEach(fitImage);}
 window.addEventListener("resize",fitImages);
-function imageNode(image,alt,site=false){const frame=el("span",undefined,`card-image${site?" site-image":""}`),node=el("img");node.src=image.url;node.alt=alt;node.loading="lazy";node.addEventListener("load",()=>fitImage(frame));frame.append(node);return frame;}
+function imageNode(image,alt,rotation=0){const frame=el("span",undefined,"card-image"),node=el("img");frame.dataset.rotation=String(rotation);node.src=image.url;node.alt=alt;node.loading="lazy";node.addEventListener("load",()=>fitImage(frame));frame.append(node);return frame;}
 function metrics(fields){
  const out=el("div",undefined,"card-metrics");
  for(const key of ["cost","power","earth","fire","water","air"]){if(!known(fields[key]))continue;const item=el("span",undefined,`metric ${key}`);item.setAttribute("aria-label",`${label(key)} ${fields[key]}`);if(symbols[key]){const symbol=el("span",symbols[key],"element-symbol");symbol.setAttribute("aria-hidden","true");item.append(symbol);}item.append(el("span",label(key),"metric-label"),el("strong",fields[key]));out.append(item);}
@@ -30,10 +30,10 @@ function fieldsNode(fields){
 function discussionLink(card){if(typeof card.discussion_url!=="string"||!/^https:\/\/discord\.com\/channels\/[1-9]\d{0,19}\/[1-9]\d{0,19}$/.test(card.discussion_url))return null;const link=el("a","Forum discussion","discussion-link");link.href=card.discussion_url;link.target="_blank";link.rel="noopener";return link;}
 function renderGallery(){
  const card=selectedCard,title=card.fields.name||"Unnamed card",total=card.image_ids.length;
- $("detail-image").replaceChildren();$("image-thumbnails").replaceChildren();if(total)$("detail-image").append(imageNode(images[card.image_ids[imageIndex]],title,isSite(card)));
+ $("detail-image").replaceChildren();$("image-thumbnails").replaceChildren();if(total)$("detail-image").append(imageNode(images[card.image_ids[imageIndex]],title,rotationFor(card,card.image_ids[imageIndex])));
  $("image-position").textContent=total?`Image ${imageIndex+1} of ${total}`:"No images";$("open-original").hidden=!total;if(total)$("open-original").href=images[card.image_ids[imageIndex]].url;
  $("image-previous").disabled=imageIndex===0;$("image-next").disabled=imageIndex>=total-1;$("image-controls").hidden=total<=1;
- if(total>1)for(const[index,id]of card.image_ids.entries()){const button=el("button",undefined,"image-thumbnail");button.type="button";button.setAttribute("aria-label",`View image ${index+1}`);button.setAttribute("aria-pressed",String(index===imageIndex));button.append(imageNode(images[id],`Image ${index+1}`,isSite(card)));button.addEventListener("click",()=>{imageIndex=index;renderGallery();});$("image-thumbnails").append(button);}requestAnimationFrame(fitImages);
+ if(total>1)for(const[index,id]of card.image_ids.entries()){const button=el("button",undefined,"image-thumbnail");button.type="button";button.setAttribute("aria-label",`View image ${index+1}`);button.setAttribute("aria-pressed",String(index===imageIndex));button.append(imageNode(images[id],`Image ${index+1}`,rotationFor(card,id)));button.addEventListener("click",()=>{imageIndex=index;renderGallery();});$("image-thumbnails").append(button);}requestAnimationFrame(fitImages);
 }
 function openCard(card){
  selectedCard=card;imageIndex=0;previousFocus=document.activeElement;previousScroll=window.scrollY;
@@ -54,7 +54,7 @@ function render(){
  const query=$("search").value.toLowerCase(),set=$("set").value,type=$("type").value,cards=catalog.cards.filter(c=>inView(c)&&(!set||c.fields.set===set)&&(!type||c.fields.type===type)&&`${c.fields.name||"Unnamed card"} ${JSON.stringify(c.fields)}`.toLowerCase().includes(query));
  $("cards").replaceChildren();const groups=new Map();for(const card of cards){const name=card.fields.set||"";if(!groups.has(name))groups.set(name,[]);groups.get(name).push(card);}
  for(const[setName,entries]of[...groups].sort(([a],[b])=>a.localeCompare(b))){const archived=view==="archive",group=el("section",undefined,"set-group"),grid=el(archived?"ul":"div",undefined,archived?"archive-list":"public-grid");group.append(el("h2",setName||"No set","set-heading"),grid);$("cards").append(group);
-  for(const card of entries.sort((a,b)=>(a.fields.name||"Unnamed card").localeCompare(b.fields.name||"Unnamed card"))){const entry=el("article",undefined,archived?"public-card archive-card":"public-card"),button=el("button",undefined,"card-open"),face=el("div",undefined,`card-face${isSite(card)?" site-face":""}`),title=card.fields.name||"Unnamed card";button.type="button";button.setAttribute("aria-label",`View ${title}`);if(card.image_ids.length)face.append(imageNode(images[card.image_ids[0]],title,isSite(card)));else face.append(el("span","No image"));const meta=el("div",undefined,"card-meta");meta.append(el("h3",title),el("p",card.fields.set||"No set","card-set"),el("p",[card.fields.type,card.fields.rarity].filter(Boolean).join(" · ")||"Type not recorded","card-type"));if(!archived)meta.append(metrics(card.fields),el("p",card.fields.rules||"Rules not recorded",`card-rules${card.fields.rules?"":" unknown"}`));button.append(face,meta);button.addEventListener("click",()=>openCard(card));entry.append(button);const footer=el("div",undefined,"card-footer");footer.append(el("span",`${card.image_ids.length} ${card.image_ids.length===1?"image":"images"}`));const link=discussionLink(card);if(link)footer.append(link);entry.append(footer);if(archived){const li=el("li");li.append(entry);grid.append(li);}else grid.append(entry);}
+  for(const card of entries.sort((a,b)=>(a.fields.name||"Unnamed card").localeCompare(b.fields.name||"Unnamed card"))){const entry=el("article",undefined,archived?"public-card archive-card":"public-card"),button=el("button",undefined,"card-open"),face=el("div",undefined,"card-face"),title=card.fields.name||"Unnamed card";button.type="button";button.setAttribute("aria-label",`View ${title}`);if(card.image_ids.length)face.append(imageNode(images[card.image_ids[0]],title,rotationFor(card,card.image_ids[0])));else face.append(el("span","No image"));const meta=el("div",undefined,"card-meta");meta.append(el("h3",title),el("p",card.fields.set||"No set","card-set"),el("p",[card.fields.type,card.fields.rarity].filter(Boolean).join(" · ")||"Type not recorded","card-type"));if(!archived)meta.append(metrics(card.fields),el("p",card.fields.rules||"Rules not recorded",`card-rules${card.fields.rules?"":" unknown"}`));button.append(face,meta);button.addEventListener("click",()=>openCard(card));entry.append(button);const footer=el("div",undefined,"card-footer");footer.append(el("span",`${card.image_ids.length} ${card.image_ids.length===1?"image":"images"}`));const link=discussionLink(card);if(link)footer.append(link);entry.append(footer);if(archived){const li=el("li");li.append(entry);grid.append(li);}else grid.append(entry);}
  }
  $("result-count").textContent=`${cards.length} ${cards.length===1?"spoiler":"spoilers"}`;$("empty").hidden=cards.length>0;$("empty").textContent=!catalog.cards.some(inView)?view==="archive"?"No archived spoilers yet.":"No current spoilers yet.":"No spoilers match.";requestAnimationFrame(fitImages);
 }
