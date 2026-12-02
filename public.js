@@ -2,7 +2,7 @@
 const $ = id => document.getElementById(id);
 const el = (tag,text,cls) => { const n=document.createElement(tag); if(text!==undefined)n.textContent=text; if(cls)n.className=cls; return n; };
 const symbols={earth:"🜃",fire:"🜂",water:"🜄",air:"🜁"};
-const removedFields=new Set(["category","collector_number","copyright","copyright_year","attack","defense","rarity","subtype","subtypes","flavor","flavor_text","artist","other_text"]);
+const removedFields=new Set(["category","collector_number","copyright","copyright_year","attack","defense","rarity","subtype","subtypes","flavor","flavor_text","artist","other_text","source","timestamp"]);
 const removedLabels=new Set([...removedFields].map(key=>key.replaceAll("_","")));
 const isRemovedField=key=>removedLabels.has(key.toLowerCase().replace(/[\s_-]+/g,""));
 function stripRemovedFields(fields){return Object.fromEntries(Object.entries(fields).filter(([key])=>!isRemovedField(key)).map(([key,value])=>[key,key==="back"?stripRemovedFields(value):key==="additional_fields"?Object.fromEntries(Object.entries(value).filter(([label])=>!isRemovedField(label))):value]));}
@@ -28,7 +28,7 @@ function metrics(fields){
 }
 function fieldsNode(fields){
  const dl=el("dl",undefined,"printed-fields"),omitted=new Set(["name","set","rules","cost","power","earth","fire","water","air","back","additional_fields","damage_grids"]);
- for(const [key,value]of Object.entries(fields)){if(omitted.has(key)||isRemovedField(key)||!known(value))continue;if(key==="timestamp"&&!fields.source)continue;const row=el("div",undefined,["typeline","source"].includes(key)?"wide":""),dd=el("dd");if(key==="source"){try{const url=new URL(value);if(!["http:","https:"].includes(url.protocol))continue;const link=el("a",value);link.href=url.href;link.target="_blank";link.rel="noopener noreferrer";dd.append(link);}catch{continue;}}else dd.textContent=value;row.append(el("dt",key==="timestamp"?"Timestamp (seconds)":label(key)),dd);dl.append(row);}
+ for(const [key,value]of Object.entries(fields)){if(omitted.has(key)||isRemovedField(key)||!known(value))continue;const row=el("div",undefined,key==="typeline"?"wide":""),dd=el("dd",value);row.append(el("dt",label(key)),dd);dl.append(row);}
  for(const [key,value]of Object.entries(fields.additional_fields||{})){if(!known(value)||isRemovedField(key))continue;const row=el("div");row.append(el("dt",key),el("dd",value));dl.append(row);}return dl;
 }
 function discussionLink(card){if(typeof card.discussion_url!=="string"||!/^https:\/\/discord\.com\/channels\/[1-9]\d{0,19}\/[1-9]\d{0,19}$/.test(card.discussion_url))return null;const link=el("a","Forum discussion","discussion-link");link.href=card.discussion_url;link.target="_blank";link.rel="noopener";return link;}
