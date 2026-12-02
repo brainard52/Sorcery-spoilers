@@ -23,28 +23,6 @@
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1576390934373998754",
-      "fields": {
-        "additional_fields": {},
-        "air": null,
-        "cost": "3",
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Broadside",
-        "power": null,
-        "rules": null,
-        "set": "Baldassare's Travels",
-        "type": null,
-        "typeline": null,
-        "water": "1"
-      },
-      "id": "0d8e3be7-eca6-41d5-9189-2c30c1c78e78",
-      "image_ids": [
-        "c49fdce9bcc64925f1daaa298eee8cc71393e66460e78ead18ca45916b072830.png"
-      ]
-    },
-    {
       "discussion_url": "https://discord.com/channels/1319120227643949211/1576395600830922804",
       "fields": {
         "additional_fields": {},
@@ -489,6 +467,7 @@
       ]
     },
     {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606288332824616",
       "fields": {
         "air": null,
         "cost": "3",
@@ -919,28 +898,6 @@
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549962772746352",
-      "fields": {
-        "additional_fields": {},
-        "air": null,
-        "cost": null,
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Walk the Plank",
-        "power": null,
-        "rules": null,
-        "set": "Baldassare's Travels",
-        "type": null,
-        "typeline": null,
-        "water": null
-      },
-      "id": "abcdf2a9-2c9e-4006-a3a4-30fe2b04a63d",
-      "image_ids": [
-        "81e22549894f50701c8430241798fb95d9675de00bb720ddb303bc2b20cfb3d2.png"
-      ]
-    },
-    {
       "discussion_url": "https://discord.com/channels/1319120227643949211/1576390979186065498",
       "fields": {
         "additional_fields": {},
@@ -1025,28 +982,6 @@
       "id": "c03de34c-a31e-44ac-a829-35d5e85b6d60",
       "image_ids": [
         "7620ea4e5ca76087dc6a24ac3dd97348dc4989d32fd023d52d70b3fed43e9b09.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1576395620640493730",
-      "fields": {
-        "additional_fields": {},
-        "air": "1",
-        "cost": "2",
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Boundless Thought ",
-        "power": null,
-        "rules": "Allied minions at affected sites are Unique and Airborne, and can't be disabled, immobile, or silenced.",
-        "set": "Baldassare's Travels",
-        "type": "Aura",
-        "typeline": "An Elite Aura of soaring fancy",
-        "water": null
-      },
-      "id": "c66e34a9-634c-40b6-a2f2-a10e88ab2204",
-      "image_ids": [
-        "2012fe163323906a25c478ffa9ac8d32e8e21b112e4113f3bb0d3313b51f960a.png"
       ]
     },
     {
@@ -1203,50 +1138,6 @@
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1576395630148849815",
-      "fields": {
-        "additional_fields": {},
-        "air": "2",
-        "cost": "3",
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Flying Machine",
-        "power": "4",
-        "rules": "Airborne\nDies to any damage.",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "Ordinary Mortals in fragile flight",
-        "water": null
-      },
-      "id": "ee19f85a-b185-4d29-9709-8702ea3f88e6",
-      "image_ids": [
-        "d482eb512b2257694a26052d516fffe0a3732a2c0da9400a8886c7e01f9821df.jpg"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1576391064799940839",
-      "fields": {
-        "additional_fields": {},
-        "air": null,
-        "cost": null,
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Last Bastion of Albespine",
-        "power": null,
-        "rules": null,
-        "set": "Baldassare's Travels",
-        "type": null,
-        "typeline": null,
-        "water": null
-      },
-      "id": "f0d60156-183d-40ee-9f6b-79b48ea02c1b",
-      "image_ids": [
-        "2edb38aff509c81ae4a1ed68bb090a348aa98a80a48c4b635cdb607109e51e57.png"
-      ]
-    },
-    {
       "discussion_url": "https://discord.com/channels/1319120227643949211/1577606024712556655",
       "fields": {
         "additional_fields": {},
@@ -1373,10 +1264,6 @@
       "url": "assets/1ea6952174ee30cbaccb057299beab1c9d1c29883a63680735fbd862ca1d2abb.png"
     },
     {
-      "id": "2012fe163323906a25c478ffa9ac8d32e8e21b112e4113f3bb0d3313b51f960a.png",
-      "url": "assets/2012fe163323906a25c478ffa9ac8d32e8e21b112e4113f3bb0d3313b51f960a.png"
-    },
-    {
       "id": "225c3cac19d9314309a69cf9ff55985ce101f261f85f5d23d3e44d5a8722891e.png",
       "url": "assets/225c3cac19d9314309a69cf9ff55985ce101f261f85f5d23d3e44d5a8722891e.png"
     },
@@ -1403,10 +1290,6 @@
     {
       "id": "2e046248befcfc2f0ea5b61c271eefa8c40e846568efd657c40f025107f11802.png",
       "url": "assets/2e046248befcfc2f0ea5b61c271eefa8c40e846568efd657c40f025107f11802.png"
-    },
-    {
-      "id": "2edb38aff509c81ae4a1ed68bb090a348aa98a80a48c4b635cdb607109e51e57.png",
-      "url": "assets/2edb38aff509c81ae4a1ed68bb090a348aa98a80a48c4b635cdb607109e51e57.png"
     },
     {
       "id": "2f30e4ac2490729a75d08e037ebd581cbd8797f631f80293ed28ebf666d4cb73.png",
@@ -1557,10 +1440,6 @@
       "url": "assets/7e89c8b02e5a62ed7c94d2047fe4b3ede31de8a79478a79151a2ee9e78790de7.png"
     },
     {
-      "id": "81e22549894f50701c8430241798fb95d9675de00bb720ddb303bc2b20cfb3d2.png",
-      "url": "assets/81e22549894f50701c8430241798fb95d9675de00bb720ddb303bc2b20cfb3d2.png"
-    },
-    {
       "id": "965f3c90737a41ee4f93d0d82300abd771d167826180f793eb0fe1efd08ecd2d.png",
       "url": "assets/965f3c90737a41ee4f93d0d82300abd771d167826180f793eb0fe1efd08ecd2d.png"
     },
@@ -1609,16 +1488,8 @@
       "url": "assets/b9d51da9d024dfb9a4bc5b3eff2c774d24a671ef6972489a0380c5b53e589a5a.png"
     },
     {
-      "id": "c49fdce9bcc64925f1daaa298eee8cc71393e66460e78ead18ca45916b072830.png",
-      "url": "assets/c49fdce9bcc64925f1daaa298eee8cc71393e66460e78ead18ca45916b072830.png"
-    },
-    {
       "id": "d19765d1f91a7ea129c69f578c6e97ceb7bfa4149965c202d7a8fdc11065afdc.png",
       "url": "assets/d19765d1f91a7ea129c69f578c6e97ceb7bfa4149965c202d7a8fdc11065afdc.png"
-    },
-    {
-      "id": "d482eb512b2257694a26052d516fffe0a3732a2c0da9400a8886c7e01f9821df.jpg",
-      "url": "assets/d482eb512b2257694a26052d516fffe0a3732a2c0da9400a8886c7e01f9821df.jpg"
     },
     {
       "id": "dcd3f63e11f1b7b4d156324de6573a8bcbfc91bbd358d0aa26e51fe359a4e90d.png",
