@@ -5,21 +5,14 @@
       "fields": {
         "additional_fields": {},
         "air": null,
-        "artist": null,
-        "attack": null,
         "cost": "3",
-        "defense": null,
         "earth": null,
         "fire": null,
-        "flavor": null,
         "life": null,
         "name": "Broadside",
-        "other_text": null,
         "power": null,
-        "rarity": null,
         "rules": null,
         "set": "Baldassare's Travels",
-        "subtypes": null,
         "type": null,
         "typeline": null,
         "water": "1"
@@ -34,30 +27,47 @@
       "fields": {
         "additional_fields": {},
         "air": "1",
-        "artist": null,
-        "attack": null,
         "cost": null,
-        "defense": null,
         "earth": null,
         "fire": null,
-        "flavor": null,
         "life": null,
         "name": "A very Little House",
-        "other_text": null,
         "power": null,
-        "rarity": "Unique",
         "rules": "Once per game, your Avatar may return home.",
         "set": "Baldassare's Travels",
-        "subtypes": null,
+        "source": "https://www.youtube.com/watch?v=NPd_t2Un-4g",
+        "timestamp": 9.0,
         "type": "Site",
         "typeline": "A Unique Site where the journey began",
         "water": null
       },
       "id": "24410265-df1e-4611-9b0f-0b48e0b72cb2",
       "image_ids": [
-        "48189ee01869d188e5bbb6c4ebe329468765c0419ee958e36e09e58259510689.png",
-        "2c9b769aa518182dba8a21dd6529c4764b0653068fd1f5e1024393692222bd26.png",
-        "79f1336b98c0a4662b237e4bdb3e85952691ecb45029574f259fb005bea20a46.png"
+        "2413d9a99534a58346a38c0843b778170fbd3e82576e22e9658de84db6442af2.png",
+        "48189ee01869d188e5bbb6c4ebe329468765c0419ee958e36e09e58259510689.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": "1",
+        "cost": "3",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Spectral Sailors",
+        "power": "3",
+        "rules": "Voidwalk",
+        "set": "Baldassare's Travels",
+        "source": "https://www.youtube.com/watch?v=NPd_t2Un-4g",
+        "timestamp": 17.0,
+        "type": "Minion",
+        "typeline": "Ordinary Spirits sail winds of eternity",
+        "water": null
+      },
+      "id": "26750148-37a2-4173-9e0d-bfc730072727",
+      "image_ids": [
+        "ea7f7f3d97bb3e317f6931433eb8da1439fe9086849c59ebc38aaebad63af2db.png"
       ]
     },
     {
@@ -65,21 +75,14 @@
       "fields": {
         "additional_fields": {},
         "air": null,
-        "artist": null,
-        "attack": null,
         "cost": null,
-        "defense": null,
         "earth": null,
         "fire": "1",
-        "flavor": null,
         "life": null,
         "name": "Endless Desert",
-        "other_text": null,
         "power": null,
-        "rarity": "Exceptional",
         "rules": "Far East Genesis -> Draw a Site",
         "set": "Baldassare's Travels",
-        "subtypes": "Desert",
         "type": "Site",
         "typeline": "An Exceptional Site of ???",
         "water": null
@@ -91,25 +94,153 @@
       ]
     },
     {
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "2",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Sing-song Siren",
+        "power": "2",
+        "rules": "Submerge\nOnce on ???",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "An Exceptional Fae grows her fanbase",
+        "water": "2"
+      },
+      "id": "33b4570a-5166-4714-86da-12024b61683b",
+      "image_ids": [
+        "e7e248f144479050e3d93899b30a381374c75cfdd6799c32e6b8e0b44c5ea03a.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "1",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "The Jade Monkey",
+        "power": null,
+        "rules": "Other nearby artifacts can't be carried.",
+        "set": "Baldassare's Travels",
+        "source": "https://www.youtube.com/watch?v=NPd_t2Un-4g",
+        "timestamp": 27.0,
+        "type": "Artifact",
+        "typeline": "A Unique Relic, the object of all obsession",
+        "water": null
+      },
+      "id": "3ce1e2cc-4e37-4d44-8535-05f8555040d6",
+      "image_ids": [
+        "7d2ed4bf9e5288dc2f8b21f219a99b9f1cc34f3b1c9f436f11ccfb4582d287da.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "5",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Tandoraz",
+        "power": "5",
+        "rules": "Submerge, Waterbound\nMay attack enemies from one step away.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "An Exceptional Beast, neck gone long",
+        "water": "3"
+      },
+      "id": "4186f5dc-94fd-4727-a3a3-5c3ffdbb05b2",
+      "image_ids": [
+        "33e697d51e4fe872ae716a4a7018a043e5c4ee49b8bb632029165c6ef5f6816b.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "3",
+        "damage_grids": [
+          {
+            "cells": [
+              [
+                {
+                  "marker": "none",
+                  "value": "1"
+                },
+                {
+                  "marker": "none",
+                  "value": "1"
+                },
+                {
+                  "marker": "none",
+                  "value": "1"
+                }
+              ],
+              [
+                {
+                  "marker": "none",
+                  "value": "1"
+                },
+                {
+                  "marker": "border",
+                  "value": "3"
+                },
+                {
+                  "marker": "none",
+                  "value": "1"
+                }
+              ],
+              [
+                {
+                  "marker": "none",
+                  "value": "1"
+                },
+                {
+                  "marker": "none",
+                  "value": "1"
+                },
+                {
+                  "marker": "none",
+                  "value": "1"
+                }
+              ]
+            ],
+            "label": ""
+          }
+        ],
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Powder Keg",
+        "power": null,
+        "rules": "If damage is dealt here, Keg explodes, dealing damage:",
+        "set": "Baldassare's Travels",
+        "type": "Artifact",
+        "typeline": "An Ordinary Device, ready to blow",
+        "water": null
+      },
+      "id": "42c04e41-bd3d-4186-bd97-bf20802b97d8",
+      "image_ids": [
+        "a75a369c74086aa949a5263cc5c6ff53d056460150aff60118b76739e5e738dd.png"
+      ]
+    },
+    {
       "discussion_url": "https://discord.com/channels/1319120227643949211/1576381361646870648",
       "fields": {
         "additional_fields": {},
         "air": null,
-        "artist": "Ralph Horsley",
-        "attack": null,
         "cost": "?",
-        "defense": null,
         "earth": null,
         "fire": "?",
-        "flavor": null,
         "life": null,
         "name": "Loot Goblin",
-        "other_text": null,
         "power": "1",
-        "rarity": "Elite",
         "rules": "Genesis -> Takes five steps of your opponent's choice, leaving a trail of Treasure tokens behind.",
         "set": "Baldassare's Travels",
-        "subtypes": "Fae",
         "type": "Minion",
         "typeline": "An Elite Fae double-scoots, triple-shoots",
         "water": null
@@ -124,21 +255,14 @@
       "fields": {
         "additional_fields": {},
         "air": "99",
-        "artist": null,
-        "attack": null,
         "cost": null,
-        "defense": null,
         "earth": null,
         "fire": null,
-        "flavor": null,
         "life": null,
         "name": "Nelly Bly",
-        "other_text": null,
         "power": "2",
-        "rarity": null,
         "rules": "...st and Far West ...\n\n... circumnavigate the realm ... goal, draw three spells.",
         "set": "Baldassare's Travels",
-        "subtypes": null,
         "type": "Minion",
         "typeline": null,
         "water": null
@@ -151,25 +275,62 @@
       ]
     },
     {
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "2",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Treasure Map",
+        "power": null,
+        "rules": null,
+        "set": "Baldassare's Travels",
+        "type": null,
+        "typeline": null,
+        "water": null
+      },
+      "id": "65f289bf-3532-4282-9bad-85232bb5ef46",
+      "image_ids": [
+        "082cc188c7bc8d53336f064fc3dd9fd455cd108ac9861246387e9253808df76c.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "3",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Set Sail",
+        "power": null,
+        "rules": "One at a time, you may move each ally one step to a water site it's adjacent to. Draw a spell.",
+        "set": "Baldassare's Travels",
+        "type": "Magic",
+        "typeline": "Ordinary Magic to ???",
+        "water": "2"
+      },
+      "id": "69917d36-f696-44e8-875c-9adc54d7da3d",
+      "image_ids": [
+        "965f3c90737a41ee4f93d0d82300abd771d167826180f793eb0fe1efd08ecd2d.png"
+      ]
+    },
+    {
       "discussion_url": "https://discord.com/channels/1319120227643949211/1576395616626409502",
       "fields": {
         "additional_fields": {},
         "air": "2",
-        "artist": null,
-        "attack": null,
         "cost": "3",
-        "defense": null,
         "earth": null,
         "fire": null,
-        "flavor": null,
         "life": null,
         "name": "Zig Zag Dragon Fly",
-        "other_text": null,
         "power": "3",
-        "rarity": "Exceptional",
         "rules": "Airborne, Movement +1\nCan only move diagonally.",
         "set": "Baldassare's Travels",
-        "subtypes": "Beast",
+        "source": "https://www.youtube.com/watch?v=NPd_t2Un-4g",
+        "timestamp": 30.0,
         "type": "Minion",
         "typeline": "An Exceptional Beast buzzes ...",
         "water": null
@@ -180,25 +341,176 @@
       ]
     },
     {
+      "fields": {
+        "additional_fields": {},
+        "air": "1",
+        "cost": "3",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Imaginary Friend",
+        "power": "4",
+        "rules": "Stealth\nIf not adjacent to a small allied minion, return the Friend to its owner's hand.",
+        "set": "Baldassare's Travels",
+        "source": "https://www.youtube.com/watch?v=NPd_t2Un-4g",
+        "timestamp": 9.0,
+        "type": "Minion",
+        "typeline": "An Exceptional Spirit loyal to the lonely",
+        "water": null
+      },
+      "id": "8a810e2e-38b1-4210-bae9-c48703359368",
+      "image_ids": [
+        "5e09aef565bc6aa7a67b8734d7daebafbc1280cfcd0e70996a6c21927feb62a8.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "3",
+        "earth": "2",
+        "fire": null,
+        "life": null,
+        "name": "Chosen One",
+        "power": null,
+        "rules": "Choose an Ordinary Mortal to become Unique. For the rest of the game, it has \"At the end of your turn, gain Ward or +1 power permanently.\"",
+        "set": "Baldassare's Travels",
+        "source": "https://www.youtube.com/watch?v=NPd_t2Un-4g",
+        "timestamp": 9.0,
+        "type": "Magic",
+        "typeline": "A higher power intervenes by Unique Magic",
+        "water": null
+      },
+      "id": "8c0936c5-ce3b-405c-9b84-069f6a6dcc47",
+      "image_ids": [
+        "631cde6f5b502966ff7ab0d50fd04ba3653ed2bc0d37887b4a814b4e89087149.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "4",
+        "earth": null,
+        "fire": "2",
+        "life": null,
+        "name": "Blunderbuss Buffoons",
+        "power": "4",
+        "rules": "Genesis -> Flip a coin. If heads, they shoot a 2-damage projectile. If tails, they shoot you for 2 damage.",
+        "set": "Baldassare's Travels",
+        "source": "https://www.youtube.com/watch?v=NPd_t2Un-4g",
+        "timestamp": 16.0,
+        "type": "Minion",
+        "typeline": "Exceptional Giants armed and cantankerous",
+        "water": null
+      },
+      "id": "9351d0c3-f655-44c7-a099-372a433ee3de",
+      "image_ids": [
+        "225c3cac19d9314309a69cf9ff55985ce101f261f85f5d23d3e44d5a8722891e.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "4",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "King Croc",
+        "power": "4",
+        "rules": "Submerge\nCan and must be cast beneath any water site.",
+        "set": "Baldassare's Travels",
+        "source": "https://www.youtube.com/watch?v=NPd_t2Un-4g",
+        "timestamp": 19.0,
+        "type": "Minion",
+        "typeline": "An Ordinary Beast of interrupted torpor",
+        "water": "2"
+      },
+      "id": "9370dc3f-c02c-4c59-ba6d-1f78545e4b9b",
+      "image_ids": [
+        "583496f1149870221da17379c236ee8c4314d2a76097bf3c6f2c2dd47988cb3c.png",
+        "de54fec1ae46c7bbc000d2a8de9183b7c7c46d5cb9e8d499595c05baa82b87c9.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": "1",
+        "cost": "2",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Boundless Thought",
+        "power": null,
+        "rules": "Allied minions at affected sites are Unique and Airborne, and can't be disabled, immobile, or silenced.",
+        "set": "Baldassare's Travels",
+        "source": "https://www.youtube.com/watch?v=NPd_t2Un-4g",
+        "timestamp": 9.0,
+        "type": "Aura",
+        "typeline": "An Elite Aura of soaring fancy",
+        "water": null
+      },
+      "id": "99b46411-4d96-4430-9781-c66466c55016",
+      "image_ids": [
+        "303430e32bde4e0ded5416d1cbf6afc6ef1d0e9f1237ac046c3b032a32f0b283.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": "1",
+        "cost": null,
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": null,
+        "power": null,
+        "rules": null,
+        "set": "Baldassare's Travels",
+        "type": null,
+        "typeline": null,
+        "water": null
+      },
+      "id": "a950b0d6-f634-44d5-b490-132765cdba1e",
+      "image_ids": [
+        "9cf7fa895a9ba1ea7c8ed012f525b000b2ef9fe22636637cb482f337779280f8.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": null,
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Walk the Plank",
+        "power": null,
+        "rules": null,
+        "set": "Baldassare's Travels",
+        "type": null,
+        "typeline": null,
+        "water": null
+      },
+      "id": "abcdf2a9-2c9e-4006-a3a4-30fe2b04a63d",
+      "image_ids": [
+        "81e22549894f50701c8430241798fb95d9675de00bb720ddb303bc2b20cfb3d2.png"
+      ]
+    },
+    {
       "discussion_url": "https://discord.com/channels/1319120227643949211/1576390979186065498",
       "fields": {
         "additional_fields": {},
         "air": null,
-        "artist": "Doug Kovacs",
-        "attack": null,
         "cost": "2",
-        "defense": null,
         "earth": null,
         "fire": null,
-        "flavor": "Genesis -> May deal 1 damage to an adjacent minion, disabling it until your next turn.",
         "life": null,
         "name": "Poison Dart Frogs",
-        "other_text": null,
         "power": null,
-        "rarity": "Exceptional",
         "rules": null,
         "set": "Baldassare's Travels",
-        "subtypes": "Beast",
         "type": "Minion",
         "typeline": "Exceptional Beasts of puff puff paralysis.",
         "water": "1"
@@ -209,32 +521,90 @@
       ]
     },
     {
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "4",
+        "earth": "2",
+        "fire": null,
+        "life": null,
+        "name": "Oroki Sloth",
+        "power": "5",
+        "rules": "Can't move to attack or defend",
+        "set": "Baldassare's Travels",
+        "source": "https://www.youtube.com/watch?v=NPd_t2Un-4g",
+        "timestamp": 36.0,
+        "type": "Minion",
+        "typeline": "An Ordinary Beast in no hurry at all",
+        "water": null
+      },
+      "id": "b19b2b0d-6ae7-41c0-a9cd-4a5df5fb90c5",
+      "image_ids": [
+        "4e23eb0e8c90beac8cafaf87cdd779dddb3ea26e422ce937bab6829b6b101812.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": "1",
+        "cost": "6",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Giant Pelican",
+        "power": "6",
+        "rules": null,
+        "set": "Baldassare's Travels",
+        "type": null,
+        "typeline": null,
+        "water": null
+      },
+      "id": "b9affed0-8bb8-4657-87e0-d9f45b3becdc",
+      "image_ids": [
+        "dcd3f63e11f1b7b4d156324de6573a8bcbfc91bbd358d0aa26e51fe359a4e90d.png"
+      ]
+    },
+    {
       "discussion_url": "https://discord.com/channels/1319120227643949211/1576395620640493730",
       "fields": {
         "additional_fields": {},
         "air": "1",
-        "artist": "Juan Machuca",
-        "attack": null,
         "cost": "2",
-        "defense": null,
         "earth": null,
         "fire": null,
-        "flavor": null,
         "life": null,
         "name": "Boundless Thought ",
-        "other_text": null,
         "power": null,
-        "rarity": "Elite",
         "rules": "Allied minions at affected sites are Unique and Airborne, and can't be disabled, immobile, or silenced.",
         "set": "Baldassare's Travels",
-        "subtypes": "Aura",
         "type": "Aura",
         "typeline": "An Elite Aura of soaring fancy",
         "water": null
       },
       "id": "c66e34a9-634c-40b6-a2f2-a10e88ab2204",
       "image_ids": [
-        "a2ebc2d821d5dfb78613af5ba625e5be2f07a03cce072eb27a066b58f31245db.jpg"
+        "2012fe163323906a25c478ffa9ac8d32e8e21b112e4113f3bb0d3313b51f960a.png"
+      ]
+    },
+    {
+      "fields": {
+        "additional_fields": {},
+        "air": "1",
+        "cost": "4",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Whisperwomp",
+        "power": "4",
+        "rules": "Genesis -> Your opponent may disarm a Trap, or look at your hand.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "An Exceptional Giant spills the beans",
+        "water": null
+      },
+      "id": "cdd877ab-0b6b-4d3a-abdb-0d4ca9d31451",
+      "image_ids": [
+        "031cdd861acc785566f57667d388f3dca199832a0b74fac1836280574654f914.png"
       ]
     },
     {
@@ -242,21 +612,14 @@
       "fields": {
         "additional_fields": {},
         "air": null,
-        "artist": null,
-        "attack": null,
         "cost": "5",
-        "defense": null,
         "earth": null,
         "fire": "2",
-        "flavor": null,
         "life": null,
         "name": "Yahoo???",
-        "other_text": null,
         "power": null,
-        "rarity": "Ordinary",
         "rules": null,
         "set": "Baldassare's Travels",
-        "subtypes": "Fae",
         "type": "Minion",
         "typeline": "Ordinary Fae move at the jingle of coins.",
         "water": null
@@ -274,21 +637,14 @@
       "fields": {
         "additional_fields": {},
         "air": null,
-        "artist": null,
-        "attack": null,
         "cost": null,
-        "defense": null,
         "earth": null,
         "fire": null,
-        "flavor": null,
         "life": null,
         "name": "Ziggurat ???",
-        "other_text": null,
         "power": null,
-        "rarity": null,
         "rules": null,
         "set": "Baldassare's Travels",
-        "subtypes": null,
         "type": null,
         "typeline": null,
         "water": null
@@ -303,21 +659,14 @@
       "fields": {
         "additional_fields": {},
         "air": "2",
-        "artist": null,
-        "attack": null,
         "cost": "3",
-        "defense": null,
         "earth": null,
         "fire": null,
-        "flavor": null,
         "life": null,
         "name": "Flying Machine",
-        "other_text": null,
         "power": "4",
-        "rarity": "Ordinary",
         "rules": "Airborne\nDies to any damage.",
         "set": "Baldassare's Travels",
-        "subtypes": "Mortal",
         "type": "Minion",
         "typeline": "Ordinary Mortals in fragile flight",
         "water": null
@@ -332,21 +681,14 @@
       "fields": {
         "additional_fields": {},
         "air": null,
-        "artist": null,
-        "attack": null,
         "cost": null,
-        "defense": null,
         "earth": null,
         "fire": null,
-        "flavor": null,
         "life": null,
         "name": "Last Bastion of Albespine",
-        "other_text": null,
         "power": null,
-        "rarity": null,
         "rules": null,
         "set": "Baldassare's Travels",
-        "subtypes": null,
         "type": null,
         "typeline": null,
         "water": null
@@ -361,21 +703,16 @@
       "fields": {
         "additional_fields": {},
         "air": null,
-        "artist": null,
-        "attack": null,
         "cost": "5",
-        "defense": null,
         "earth": null,
         "fire": null,
-        "flavor": null,
         "life": null,
         "name": "Realm in a Bottle",
-        "other_text": null,
         "power": null,
-        "rarity": "Unique",
         "rules": "Genesis -> Create a separate 2x2 realm. Starting with you, players alternate playing their top sites ... may summon and conjure there ... nothing goes in or out. If the bottle ... inside is banished. ",
         "set": "Baldassare's Travels",
-        "subtypes": "Relic",
+        "source": "https://www.youtube.com/watch?v=NPd_t2Un-4g",
+        "timestamp": 27.0,
         "type": "Artifact",
         "typeline": "A Unique Relic with a world within",
         "water": null
@@ -394,8 +731,16 @@
   ],
   "images": [
     {
+      "id": "031cdd861acc785566f57667d388f3dca199832a0b74fac1836280574654f914.png",
+      "url": "assets/031cdd861acc785566f57667d388f3dca199832a0b74fac1836280574654f914.png"
+    },
+    {
       "id": "06a675ec23f633b60820530566b545c1c96385fb935469fc988eaa5ebb6ec406.png",
       "url": "assets/06a675ec23f633b60820530566b545c1c96385fb935469fc988eaa5ebb6ec406.png"
+    },
+    {
+      "id": "082cc188c7bc8d53336f064fc3dd9fd455cd108ac9861246387e9253808df76c.png",
+      "url": "assets/082cc188c7bc8d53336f064fc3dd9fd455cd108ac9861246387e9253808df76c.png"
     },
     {
       "id": "1b2a4c20c0241188d67ad3b26185e1581130ade41381588c82f2779830130dc4.png",
@@ -410,8 +755,16 @@
       "url": "assets/1ea6952174ee30cbaccb057299beab1c9d1c29883a63680735fbd862ca1d2abb.png"
     },
     {
-      "id": "2c9b769aa518182dba8a21dd6529c4764b0653068fd1f5e1024393692222bd26.png",
-      "url": "assets/2c9b769aa518182dba8a21dd6529c4764b0653068fd1f5e1024393692222bd26.png"
+      "id": "2012fe163323906a25c478ffa9ac8d32e8e21b112e4113f3bb0d3313b51f960a.png",
+      "url": "assets/2012fe163323906a25c478ffa9ac8d32e8e21b112e4113f3bb0d3313b51f960a.png"
+    },
+    {
+      "id": "225c3cac19d9314309a69cf9ff55985ce101f261f85f5d23d3e44d5a8722891e.png",
+      "url": "assets/225c3cac19d9314309a69cf9ff55985ce101f261f85f5d23d3e44d5a8722891e.png"
+    },
+    {
+      "id": "2413d9a99534a58346a38c0843b778170fbd3e82576e22e9658de84db6442af2.png",
+      "url": "assets/2413d9a99534a58346a38c0843b778170fbd3e82576e22e9658de84db6442af2.png"
     },
     {
       "id": "2d5a701cba5276acdb46823bdcb564b43ad3f326ac9aa509ebf10e00c3b154ff.png",
@@ -424,6 +777,14 @@
     {
       "id": "2f30e4ac2490729a75d08e037ebd581cbd8797f631f80293ed28ebf666d4cb73.png",
       "url": "assets/2f30e4ac2490729a75d08e037ebd581cbd8797f631f80293ed28ebf666d4cb73.png"
+    },
+    {
+      "id": "303430e32bde4e0ded5416d1cbf6afc6ef1d0e9f1237ac046c3b032a32f0b283.png",
+      "url": "assets/303430e32bde4e0ded5416d1cbf6afc6ef1d0e9f1237ac046c3b032a32f0b283.png"
+    },
+    {
+      "id": "33e697d51e4fe872ae716a4a7018a043e5c4ee49b8bb632029165c6ef5f6816b.png",
+      "url": "assets/33e697d51e4fe872ae716a4a7018a043e5c4ee49b8bb632029165c6ef5f6816b.png"
     },
     {
       "id": "3890050929c63ec9e3d5ed5a8b874d33f62922f3e538ebe57385a509bd1e7466.png",
@@ -442,12 +803,28 @@
       "url": "assets/4845b2b1e82171f79d5e7847edaa7841c53a758b90de0273185de49b91070863.png"
     },
     {
+      "id": "4e23eb0e8c90beac8cafaf87cdd779dddb3ea26e422ce937bab6829b6b101812.png",
+      "url": "assets/4e23eb0e8c90beac8cafaf87cdd779dddb3ea26e422ce937bab6829b6b101812.png"
+    },
+    {
+      "id": "583496f1149870221da17379c236ee8c4314d2a76097bf3c6f2c2dd47988cb3c.png",
+      "url": "assets/583496f1149870221da17379c236ee8c4314d2a76097bf3c6f2c2dd47988cb3c.png"
+    },
+    {
       "id": "5b062c5247bebab40c84731909408ce3c06e8412ad61280ada367f710043e08b.png",
       "url": "assets/5b062c5247bebab40c84731909408ce3c06e8412ad61280ada367f710043e08b.png"
     },
     {
       "id": "5db83795ddd9b46527983249f537a9ee0b022904e81802b7bca0cb06b9dd809e.png",
       "url": "assets/5db83795ddd9b46527983249f537a9ee0b022904e81802b7bca0cb06b9dd809e.png"
+    },
+    {
+      "id": "5e09aef565bc6aa7a67b8734d7daebafbc1280cfcd0e70996a6c21927feb62a8.png",
+      "url": "assets/5e09aef565bc6aa7a67b8734d7daebafbc1280cfcd0e70996a6c21927feb62a8.png"
+    },
+    {
+      "id": "631cde6f5b502966ff7ab0d50fd04ba3653ed2bc0d37887b4a814b4e89087149.png",
+      "url": "assets/631cde6f5b502966ff7ab0d50fd04ba3653ed2bc0d37887b4a814b4e89087149.png"
     },
     {
       "id": "6938f83663383e16486fba37cca9c4773a0a64a414b3cedc60a04315e1072eb8.png",
@@ -462,28 +839,40 @@
       "url": "assets/76cd588de531bf79cc18855ab3f65fc70ac10bb24753b5b65d93d2997727a066.png"
     },
     {
-      "id": "79f1336b98c0a4662b237e4bdb3e85952691ecb45029574f259fb005bea20a46.png",
-      "url": "assets/79f1336b98c0a4662b237e4bdb3e85952691ecb45029574f259fb005bea20a46.png"
-    },
-    {
       "id": "7b848ddc8a4c686cc495e89d0ac021e895fa1cbc17e099d32a705d8ddcba071b.png",
       "url": "assets/7b848ddc8a4c686cc495e89d0ac021e895fa1cbc17e099d32a705d8ddcba071b.png"
+    },
+    {
+      "id": "7d2ed4bf9e5288dc2f8b21f219a99b9f1cc34f3b1c9f436f11ccfb4582d287da.png",
+      "url": "assets/7d2ed4bf9e5288dc2f8b21f219a99b9f1cc34f3b1c9f436f11ccfb4582d287da.png"
+    },
+    {
+      "id": "81e22549894f50701c8430241798fb95d9675de00bb720ddb303bc2b20cfb3d2.png",
+      "url": "assets/81e22549894f50701c8430241798fb95d9675de00bb720ddb303bc2b20cfb3d2.png"
     },
     {
       "id": "83016e00ee8307aaac01eb63e3b15cc920e4f51dd0812885f92bd96487a70dfd.png",
       "url": "assets/83016e00ee8307aaac01eb63e3b15cc920e4f51dd0812885f92bd96487a70dfd.png"
     },
     {
+      "id": "965f3c90737a41ee4f93d0d82300abd771d167826180f793eb0fe1efd08ecd2d.png",
+      "url": "assets/965f3c90737a41ee4f93d0d82300abd771d167826180f793eb0fe1efd08ecd2d.png"
+    },
+    {
+      "id": "9cf7fa895a9ba1ea7c8ed012f525b000b2ef9fe22636637cb482f337779280f8.png",
+      "url": "assets/9cf7fa895a9ba1ea7c8ed012f525b000b2ef9fe22636637cb482f337779280f8.png"
+    },
+    {
       "id": "a1dc00ce559a8578dbae2010bf164aff22e42108e6e6bb0fc2945f52bf46abba.png",
       "url": "assets/a1dc00ce559a8578dbae2010bf164aff22e42108e6e6bb0fc2945f52bf46abba.png"
     },
     {
-      "id": "a2ebc2d821d5dfb78613af5ba625e5be2f07a03cce072eb27a066b58f31245db.jpg",
-      "url": "assets/a2ebc2d821d5dfb78613af5ba625e5be2f07a03cce072eb27a066b58f31245db.jpg"
-    },
-    {
       "id": "a5488361b781e4b449ff1f7c43a690c1c951361102c19fa43d11eef1a38d5d63.png",
       "url": "assets/a5488361b781e4b449ff1f7c43a690c1c951361102c19fa43d11eef1a38d5d63.png"
+    },
+    {
+      "id": "a75a369c74086aa949a5263cc5c6ff53d056460150aff60118b76739e5e738dd.png",
+      "url": "assets/a75a369c74086aa949a5263cc5c6ff53d056460150aff60118b76739e5e738dd.png"
     },
     {
       "id": "ae6ce23aa1faa19ab6213f79e08ab8b1acb370a4e69da64006de367fb171ed68.png",
@@ -500,6 +889,22 @@
     {
       "id": "d482eb512b2257694a26052d516fffe0a3732a2c0da9400a8886c7e01f9821df.jpg",
       "url": "assets/d482eb512b2257694a26052d516fffe0a3732a2c0da9400a8886c7e01f9821df.jpg"
+    },
+    {
+      "id": "dcd3f63e11f1b7b4d156324de6573a8bcbfc91bbd358d0aa26e51fe359a4e90d.png",
+      "url": "assets/dcd3f63e11f1b7b4d156324de6573a8bcbfc91bbd358d0aa26e51fe359a4e90d.png"
+    },
+    {
+      "id": "de54fec1ae46c7bbc000d2a8de9183b7c7c46d5cb9e8d499595c05baa82b87c9.png",
+      "url": "assets/de54fec1ae46c7bbc000d2a8de9183b7c7c46d5cb9e8d499595c05baa82b87c9.png"
+    },
+    {
+      "id": "e7e248f144479050e3d93899b30a381374c75cfdd6799c32e6b8e0b44c5ea03a.png",
+      "url": "assets/e7e248f144479050e3d93899b30a381374c75cfdd6799c32e6b8e0b44c5ea03a.png"
+    },
+    {
+      "id": "ea7f7f3d97bb3e317f6931433eb8da1439fe9086849c59ebc38aaebad63af2db.png",
+      "url": "assets/ea7f7f3d97bb3e317f6931433eb8da1439fe9086849c59ebc38aaebad63af2db.png"
     }
   ],
   "schema_version": 1,

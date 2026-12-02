@@ -2,7 +2,10 @@
 const $ = id => document.getElementById(id);
 const el = (tag,text,cls) => { const n=document.createElement(tag); if(text!==undefined)n.textContent=text; if(cls)n.className=cls; return n; };
 const symbols={earth:"🜃",fire:"🜂",water:"🜄",air:"🜁"};
-const removedFields=new Set(["category","collector_number","copyright","copyright_year"]);
+const removedFields=new Set(["category","collector_number","copyright","copyright_year","attack","defense","rarity","subtype","subtypes","flavor","flavor_text","artist","other_text"]);
+const removedLabels=new Set([...removedFields].map(key=>key.replaceAll("_","")));
+const isRemovedField=key=>removedLabels.has(key.toLowerCase().replace(/[\s_-]+/g,""));
+function stripRemovedFields(fields){return Object.fromEntries(Object.entries(fields).filter(([key])=>!isRemovedField(key)).map(([key,value])=>[key,key==="back"?stripRemovedFields(value):key==="additional_fields"?Object.fromEntries(Object.entries(value).filter(([label])=>!isRemovedField(label))):value]));}
 const view=document.body.dataset.view==="archive"?"archive":"current";
 let catalog,images,releasedSets,selectedCard,imageIndex=0,previousScroll=0,previousFocus;
 let catalogRequest=null,catalogSignature=null;
@@ -24,9 +27,9 @@ function metrics(fields){
  return out;
 }
 function fieldsNode(fields){
- const dl=el("dl",undefined,"printed-fields"),omitted=new Set(["name","set","rules","cost","power","earth","fire","water","air","back","additional_fields"]);
- for(const [key,value]of Object.entries(fields)){if(omitted.has(key)||removedFields.has(key)||!known(value))continue;if(key==="timestamp"&&!fields.source)continue;const row=el("div",undefined,["typeline","flavor","other_text","source"].includes(key)?"wide":""),dd=el("dd");if(key==="source"){try{const url=new URL(value);if(!["http:","https:"].includes(url.protocol))continue;const link=el("a",value);link.href=url.href;link.target="_blank";link.rel="noopener noreferrer";dd.append(link);}catch{continue;}}else dd.textContent=value;row.append(el("dt",key==="timestamp"?"Timestamp (seconds)":label(key)),dd);dl.append(row);}
- for(const [key,value]of Object.entries(fields.additional_fields||{})){if(!known(value)||removedFields.has(key.toLowerCase().replaceAll(" ","_")))continue;const row=el("div");row.append(el("dt",key),el("dd",value));dl.append(row);}return dl;
+ const dl=el("dl",undefined,"printed-fields"),omitted=new Set(["name","set","rules","cost","power","earth","fire","water","air","back","additional_fields","damage_grids"]);
+ for(const [key,value]of Object.entries(fields)){if(omitted.has(key)||isRemovedField(key)||!known(value))continue;if(key==="timestamp"&&!fields.source)continue;const row=el("div",undefined,["typeline","source"].includes(key)?"wide":""),dd=el("dd");if(key==="source"){try{const url=new URL(value);if(!["http:","https:"].includes(url.protocol))continue;const link=el("a",value);link.href=url.href;link.target="_blank";link.rel="noopener noreferrer";dd.append(link);}catch{continue;}}else dd.textContent=value;row.append(el("dt",key==="timestamp"?"Timestamp (seconds)":label(key)),dd);dl.append(row);}
+ for(const [key,value]of Object.entries(fields.additional_fields||{})){if(!known(value)||isRemovedField(key))continue;const row=el("div");row.append(el("dt",key),el("dd",value));dl.append(row);}return dl;
 }
 function discussionLink(card){if(typeof card.discussion_url!=="string"||!/^https:\/\/discord\.com\/channels\/[1-9]\d{0,19}\/[1-9]\d{0,19}$/.test(card.discussion_url))return null;const link=el("a","Forum discussion","discussion-link");link.href=card.discussion_url;link.target="_blank";link.rel="noopener";return link;}
 function renderGallery(){
@@ -37,7 +40,7 @@ function renderGallery(){
  if(total>1)for(const[index,id]of card.image_ids.entries()){const button=el("button",undefined,"image-thumbnail");button.type="button";button.setAttribute("aria-label",`View image ${index+1}`);button.setAttribute("aria-pressed",String(index===imageIndex));button.append(imageNode(images[id],`Image ${index+1}`,rotationFor(card,id)));button.addEventListener("click",()=>{imageIndex=index;renderGallery();});$("image-thumbnails").append(button);}requestAnimationFrame(fitImages);
 }
 function cardDetails(card){
- const details=el("section",undefined,"detail-fields");details.append(metrics(card.fields),el("p",card.fields.rules||"Rules not recorded","detail-rules"),fieldsNode(card.fields));if(card.fields.back)details.append(el("h3",card.fields.back.name||"Reverse face"),metrics(card.fields.back),el("p",card.fields.back.rules||"","detail-rules"),fieldsNode(card.fields.back));const link=discussionLink(card);if(link)details.append(link);return details;
+ const details=el("section",undefined,"detail-fields");details.append(metrics(card.fields),el("p",card.fields.rules||"Rules not recorded","detail-rules"),window.DamageGrids.render(card.fields.damage_grids),fieldsNode(card.fields));if(card.fields.back)details.append(el("h3",card.fields.back.name||"Reverse face"),metrics(card.fields.back),el("p",card.fields.back.rules||"","detail-rules"),window.DamageGrids.render(card.fields.back.damage_grids),fieldsNode(card.fields.back));const link=discussionLink(card);if(link)details.append(link);return details;
 }
 function openCard(card){
  selectedCard=card;imageIndex=0;previousFocus=document.activeElement;previousScroll=window.scrollY;
@@ -57,7 +60,7 @@ function render(){
  const query=$("search").value.toLowerCase(),set=$("set").value,type=$("type").value,cards=catalog.cards.filter(c=>inView(c)&&(!set||c.fields.set===set)&&(!type||c.fields.type===type)&&`${c.fields.name||"Unnamed card"} ${JSON.stringify(c.fields)}`.toLowerCase().includes(query));
  $("cards").replaceChildren();const groups=new Map();for(const card of cards){const name=card.fields.set||"";if(!groups.has(name))groups.set(name,[]);groups.get(name).push(card);}
  for(const[setName,entries]of[...groups].sort(([a],[b])=>a.localeCompare(b))){const archived=view==="archive",group=el("section",undefined,"set-group"),grid=el(archived?"ul":"div",undefined,archived?"archive-list":"public-grid");group.append(el("h2",setName||"No set","set-heading"),grid);$("cards").append(group);
-  for(const card of entries.sort((a,b)=>(a.fields.name||"Unnamed card").localeCompare(b.fields.name||"Unnamed card"))){const entry=el("article",undefined,archived?"public-card archive-card":"public-card"),button=el("button",undefined,"card-open"),face=el("div",undefined,"card-face"),title=card.fields.name||"Unnamed card";button.type="button";button.dataset.cardId=card.id;button.setAttribute("aria-label",`View ${title}`);if(card.image_ids.length)face.append(imageNode(images[card.image_ids[0]],title,rotationFor(card,card.image_ids[0])));else face.append(el("span","No image"));const meta=el("div",undefined,"card-meta");meta.append(el("h3",title),el("p",card.fields.set||"No set","card-set"),el("p",[card.fields.type,card.fields.rarity].filter(Boolean).join(" · ")||"Type not recorded","card-type"));if(!archived)meta.append(metrics(card.fields),el("p",card.fields.rules||"Rules not recorded",`card-rules${card.fields.rules?"":" unknown"}`));button.append(face,meta);button.addEventListener("click",()=>openCard(card));entry.append(button);const footer=el("div",undefined,"card-footer");footer.append(el("span",`${card.image_ids.length} ${card.image_ids.length===1?"image":"images"}`));const link=discussionLink(card);if(link)footer.append(link);entry.append(footer);if(archived){const li=el("li");li.append(entry);grid.append(li);}else grid.append(entry);}
+  for(const card of entries.sort((a,b)=>(a.fields.name||"Unnamed card").localeCompare(b.fields.name||"Unnamed card"))){const entry=el("article",undefined,archived?"public-card archive-card":"public-card"),button=el("button",undefined,"card-open"),face=el("div",undefined,"card-face"),title=card.fields.name||"Unnamed card";button.type="button";button.dataset.cardId=card.id;button.setAttribute("aria-label",`View ${title}`);if(card.image_ids.length)face.append(imageNode(images[card.image_ids[0]],title,rotationFor(card,card.image_ids[0])));else face.append(el("span","No image"));const meta=el("div",undefined,"card-meta");meta.append(el("h3",title),el("p",card.fields.set||"No set","card-set"),el("p",card.fields.type||"Type not recorded","card-type"));if(!archived)meta.append(metrics(card.fields),el("p",card.fields.rules||"Rules not recorded",`card-rules${card.fields.rules?"":" unknown"}`));if(!archived&&card.fields.damage_grids?.length)meta.append(window.DamageGrids.render(card.fields.damage_grids,{compact:true}));button.append(face,meta);button.addEventListener("click",()=>openCard(card));entry.append(button);const footer=el("div",undefined,"card-footer");footer.append(el("span",`${card.image_ids.length} ${card.image_ids.length===1?"image":"images"}`));const link=discussionLink(card);if(link)footer.append(link);entry.append(footer);if(archived){const li=el("li");li.append(entry);grid.append(li);}else grid.append(entry);}
  }
  $("result-count").textContent=`${cards.length} ${cards.length===1?"spoiler":"spoilers"}`;$("empty").hidden=cards.length>0;$("empty").textContent=!catalog.cards.some(inView)?view==="archive"?"No archived spoilers yet.":"No current spoilers yet.":"No spoilers match.";requestAnimationFrame(fitImages);
 }
@@ -66,6 +69,7 @@ async function refreshCatalog(){
  catalogRequest=(async()=>{
   const response=await fetch("catalog.json",{cache:"no-store"});if(!response.ok)throw new Error("Could not load cards.");
   const next=await response.json();if(next.schema_version!==1)throw new Error("This catalog version is not supported.");
+  next.cards=next.cards.map(card=>({...card,fields:stripRemovedFields(card.fields)}));
   const signature=JSON.stringify(next);if(signature===catalogSignature)return;
   const focus=document.activeElement,focusedCard=focus?.dataset.cardId,focusWasThumbnail=focus?.classList.contains("image-thumbnail"),focusWasDiscussion=focus?.classList.contains("discussion-link");
   const open=$("detail").open,oldImage=selectedCard?.image_ids[imageIndex],dialogScroll=$("detail").scrollTop;
