@@ -1,6 +1,7 @@
 {
   "cards": [
     {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577948282590859287",
       "fields": {
         "air": null,
         "cost": "2",
@@ -116,6 +117,7 @@
       ]
     },
     {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577948286437040189",
       "fields": {
         "air": "1",
         "cost": "6",
@@ -136,6 +138,7 @@
       ]
     },
     {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577948293403508828",
       "fields": {
         "air": "1",
         "cost": "2",
@@ -156,6 +159,7 @@
       ]
     },
     {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577948302043783211",
       "fields": {
         "air": null,
         "cost": "2",

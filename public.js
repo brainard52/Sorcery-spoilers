@@ -14,7 +14,7 @@ function stripRemovedFields(fields){return Object.fromEntries(Object.entries(fie
 let view=document.body.dataset.view==="archive"?"archive":"current",layout="grid",visibleCards=[],imageMap={},selectedCard=null,imageIndex=0,readerCards=[];
 let previousFocus=null,previousScroll=0,routeClosing=false,openedWithPush=false,toastTimer;
 const expandedSets=new Set();
-const filterState={search:"",set:"",type:"",sort:"newest"};
+const filterState={search:"",set:"",type:"",sort:"name"};
 
 function cardHash(card=null,index=0){
   const parameters=new URLSearchParams({view});
@@ -66,14 +66,13 @@ function cardLink(card,className){
 function tile(card){
   const article=node("article",undefined,"card"),link=cardLink(card,"card-open"),figure=node("div",undefined,"card-photo");
   figure.append(photo(card,card.image_ids[0]));
-  if(card.image_ids.length>1)figure.append(node("span",`${card.image_ids.length} images`,"photo-count"));
   const content=node("div",undefined,"card-content"),set=node("p",card.fields.set||"","card-set");set.title=card.fields.set||"";
   content.append(node("h2",title(card),"card-title"),set);
-  const kind=node("div",undefined,"card-subline");
-  if(card.fields.type)kind.append(node("span",card.fields.type,"card-type"));
-  if(kind.childNodes.length)content.append(kind);
-  content.append(stats(card.fields),node("p",card.fields.rules||"Text unavailable",card.fields.rules?"card-rules":"card-rules unavailable"));
-  if(card.fields.damage_grids?.length)content.append(window.DamageGrids.render(card.fields.damage_grids,{compact:true}));
+  if(layout==="reading"){
+    if(card.fields.type)content.append(node("p",card.fields.type,"card-type"));
+    content.append(stats(card.fields),node("p",card.fields.rules||"Text unavailable",card.fields.rules?"card-rules":"card-rules unavailable"));
+    if(card.fields.damage_grids?.length)content.append(window.DamageGrids.render(card.fields.damage_grids,{compact:true}));
+  }
   link.append(figure,content);article.append(link);
   const forum=discussion(card);if(forum)article.append(forum);
   return article;
