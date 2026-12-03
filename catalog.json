@@ -1,93 +1,171 @@
 {
   "cards": [
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605890939424849",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606288332824616",
       "fields": {
         "air": null,
         "cost": "3",
         "earth": null,
-        "fire": "1",
+        "fire": null,
         "life": null,
-        "name": "Loot Goblin",
-        "power": "1",
-        "rules": "Genesis -> Takes five steps of your opponent's choice, leaving a trail of Treasure tokens behind.",
+        "name": "Broadside",
+        "power": null,
+        "rules": null,
         "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "An Elite Fae double-scoots, triple-shoots",
-        "water": null
+        "type": "Magic",
+        "typeline": null,
+        "water": "1"
       },
-      "id": "0d1b4fa7-14a3-4b6f-904e-e2b97ef6c5e2",
+      "id": "6d1f8073-c065-4918-8f3a-5b402c05414b",
       "image_ids": [
-        "97d49b56c13620f0b64f62d83a57b3269e6aa821f7fe1569c1c1b446dd422fd9.png",
-        "5157f37b23845d86b4a90feea65edab4c750962713dce59b6d66dc5563315ce8.png"
+        "66444e097e375f25b74d31433ebececf7ae088a1b71c806d5f310176ecadee4d.png"
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1576395600830922804",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605945721356298",
       "fields": {
-        "additional_fields": {},
-        "air": "1",
-        "cost": null,
+        "air": null,
+        "cost": "4",
         "earth": null,
         "fire": null,
         "life": null,
-        "name": "A very Little House",
+        "name": "Walk the Plank",
         "power": null,
-        "rules": "Once per game, your Avatar may return home.",
+        "rules": "May be cast by any ally.\nPush target adjacent minion one step away, then submerge it if able.",
         "set": "Baldassare's Travels",
-        "type": "Site",
-        "typeline": "A Unique Site where the journey began",
-        "water": null
+        "type": "Magic",
+        "typeline": "Ordinary Magic and punishing plunge",
+        "water": "1"
       },
-      "id": "24410265-df1e-4611-9b0f-0b48e0b72cb2",
+      "id": "7ad4d7ce-3933-42f0-92ec-cb41ae31cb1b",
       "image_ids": [
-        "2413d9a99534a58346a38c0843b778170fbd3e82576e22e9658de84db6442af2.png",
-        "48189ee01869d188e5bbb6c4ebe329468765c0419ee958e36e09e58259510689.png"
+        "2e046248befcfc2f0ea5b61c271eefa8c40e846568efd657c40f025107f11802.png"
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549882619732120",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605973168754750",
       "fields": {
-        "additional_fields": {},
-        "air": "1",
+        "air": null,
         "cost": "3",
         "earth": null,
         "fire": null,
         "life": null,
-        "name": "Spectral Sailors",
+        "name": "Pirates",
         "power": "3",
-        "rules": "Voidwalk",
+        "rules": "Genesis -> Conjure a Treasure token atop an enemy site.",
         "set": "Baldassare's Travels",
         "type": "Minion",
-        "typeline": "Ordinary Spirits sail winds of eternity",
-        "water": null
+        "typeline": "Ordinary Mortals wake and want it back",
+        "water": "1"
       },
-      "id": "26750148-37a2-4173-9e0d-bfc730072727",
+      "id": "84c9fabb-ebdb-49bc-89b4-35630a8015fe",
       "image_ids": [
-        "ea7f7f3d97bb3e317f6931433eb8da1439fe9086849c59ebc38aaebad63af2db.png"
+        "7e89c8b02e5a62ed7c94d2047fe4b3ede31de8a79478a79151a2ee9e78790de7.png"
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1576395605117378721",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606035550642198",
       "fields": {
-        "additional_fields": {},
+        "air": "1",
+        "cost": "4",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Farabout Explorers",
+        "power": "4",
+        "rules": "Must be cast to the Far East or Far West, and may move as if they were connected.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "Ordinary Mortals press farther still",
+        "water": null
+      },
+      "id": "ff1db394-3a68-4db4-9bcb-93c992222400",
+      "image_ids": [
+        "41964c2df5ec6cd843a686a44c940e66d0bd0c486177984524a6e38e642d4200.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605979380514816",
+      "fields": {
         "air": null,
         "cost": null,
         "earth": null,
         "fire": "1",
         "life": null,
-        "name": "Endless Desert",
+        "name": "Eastern Outpust",
         "power": null,
-        "rules": "Far East Genesis -> Draw a Site",
+        "rules": "May be played to any void in the Far East.",
         "set": "Baldassare's Travels",
         "type": "Site",
-        "typeline": "An Exceptional Site of ???",
+        "typeline": "An Ordinary Site of sun-dried provisions",
         "water": null
       },
-      "id": "2a0b37f0-1565-46cf-aabd-dc11992871fe",
+      "id": "855ec1c7-47b3-44c2-a978-9854d8eb4e36",
       "image_ids": [
-        "2f30e4ac2490729a75d08e037ebd581cbd8797f631f80293ed28ebf666d4cb73.png",
-        "ae6ce23aa1faa19ab6213f79e08ab8b1acb370a4e69da64006de367fb171ed68.png"
+        "5050187e2f846b43b4b8a4454fb3a05b0584c940584a16752c9f9e2c0280a0e7.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606020941742110",
+      "fields": {
+        "air": null,
+        "cost": "6",
+        "earth": null,
+        "fire": "3",
+        "life": null,
+        "name": "Remulus Immortals",
+        "power": "4",
+        "rules": "Deathrite -> Resummin them a step eastward, if able, or banish them.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "Unique Mortals sprung from Dragon teeth",
+        "water": null
+      },
+      "id": "e6294928-e132-4dfb-b72e-934500ac15ec",
+      "image_ids": [
+        "522ad2297acd310d67b32659d052e4a8cb7cfeb4a973da36c0f3a2bfcf869436.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606016542052373",
+      "fields": {
+        "air": null,
+        "cost": null,
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Slipstream",
+        "power": null,
+        "rules": "Trap 1 -> Pull in a unit from an adjacent site.",
+        "set": "Baldassare's Travels",
+        "type": "Site",
+        "typeline": "An Ordinary Site of tidal-gaah-sploosh!",
+        "water": "1"
+      },
+      "id": "d4b9a4d8-4af1-4bd7-a774-225f4896434a",
+      "image_ids": [
+        "294df9bf52babbaff42ce2572dc6f900cec97ae946b03d08520b30ff4a018392.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606029942849576",
+      "fields": {
+        "air": null,
+        "cost": null,
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Eye of the Storm",
+        "power": null,
+        "rules": "Trap 4 -> Return all surrounding minions and artifacts to their owner's hand.",
+        "set": "Baldassare's Travels",
+        "type": "Site",
+        "typeline": "A Unique Site of eerie reprive",
+        "water": "1"
+      },
+      "id": "fd1f3e87-93ef-4cc6-9a4c-c95983ffaaef",
+      "image_ids": [
+        "65214e023c69be3258edeff457d08cb21815bf9936f54c993f1941c659ce9021.png"
       ]
     },
     {
@@ -112,47 +190,386 @@
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549886939992186",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605938842570855",
       "fields": {
-        "additional_fields": {},
+        "air": null,
+        "cost": "6",
+        "earth": null,
+        "fire": "2",
+        "life": null,
+        "name": "Zanth",
+        "power": "7",
+        "rules": "Can't carry anything",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "An Elite Beast ???",
+        "water": null
+      },
+      "id": "79f1bf4f-c4f3-415c-84e1-a2d1c4ed0717",
+      "image_ids": [
+        "b5e0f7c7ddfef4d5c5c908736d135a91f92f5e592dca0fc6103538728d87d355.png",
+        "68b8ff8f416c32d6bec00a22d2e739b4013089562e1733b3bae65f46d7b5bc8b.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605911919329331",
+      "fields": {
+        "air": null,
+        "cost": null,
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Treasure",
+        "power": null,
+        "rules": "At the start of your turn, bearer may sacrifice this and another artifact they carry to draw a spell.",
+        "set": "Baldassare's Travels",
+        "type": "Artifact",
+        "typeline": "An Ordinary Relic, the chase is on!",
+        "water": null
+      },
+      "id": "48c3a9c2-57f0-45d1-b292-759f155728f7",
+      "image_ids": [
+        "5f919914575cdcb5449170d01f199d0667a210975b9a516fefe85eb5e4e4c57d.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605890939424849",
+      "fields": {
+        "air": null,
+        "cost": "3",
+        "earth": null,
+        "fire": "1",
+        "life": null,
+        "name": "Loot Goblin",
+        "power": "1",
+        "rules": "Genesis -> Takes five steps of your opponent's choice, leaving a trail of Treasure tokens behind.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "An Elite Fae double-scoots, triple-shoots",
+        "water": null
+      },
+      "id": "0d1b4fa7-14a3-4b6f-904e-e2b97ef6c5e2",
+      "image_ids": [
+        "97d49b56c13620f0b64f62d83a57b3269e6aa821f7fe1569c1c1b446dd422fd9.png",
+        "5157f37b23845d86b4a90feea65edab4c750962713dce59b6d66dc5563315ce8.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606007973093446",
+      "fields": {
+        "air": "2",
+        "cost": "2",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Grand Heist",
+        "power": null,
+        "rules": "Up to five allied minions each gain a different specialty: +1 Power, Ranged, Stealth, Ward, or Protected from sites.",
+        "set": "Baldassare's Travels",
+        "type": "Magic",
+        "typeline": "Unique Magic seeks a certain set of skills",
+        "water": null
+      },
+      "id": "c94fe332-e926-4976-acdd-2d89fe37fc05",
+      "image_ids": [
+        "4ebcac010d185ff04c53e5f621f6ed0a079c2b7c704a6b7301e5fd8751d1be13.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605929744990329",
+      "fields": {
         "air": null,
         "cost": "2",
         "earth": null,
         "fire": null,
         "life": null,
-        "name": "Sing-song Siren",
+        "name": "Baron of Felbog",
         "power": "2",
-        "rules": "Submerge\nOnce on ???",
+        "rules": null,
         "set": "Baldassare's Travels",
         "type": "Minion",
-        "typeline": "An Exceptional Fae grows her fanbase",
-        "water": "2"
+        "typeline": "Unique Beast raises them right",
+        "water": "1"
       },
-      "id": "33b4570a-5166-4714-86da-12024b61683b",
+      "id": "64a713d8-3419-4c5d-ad1e-727613f8b773",
       "image_ids": [
-        "e7e248f144479050e3d93899b30a381374c75cfdd6799c32e6b8e0b44c5ea03a.png"
+        "2533b7c9315624fe493fd065a905f0f7e3b34ebd1d19ac01bec428eee0dbaca1.png"
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549891545210970",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605963467460638",
       "fields": {
-        "additional_fields": {},
         "air": null,
-        "cost": "1",
+        "cost": "2",
+        "earth": "1",
+        "fire": null,
+        "life": null,
+        "name": "Enbiggen",
+        "power": null,
+        "rules": "Until your next turn, a minion gains +3 power and is immobile.",
+        "set": "Baldassare's Travels",
+        "type": "Magic",
+        "typeline": "Ordinary Magic grows out of bounds",
+        "water": null
+      },
+      "id": "7deda782-f8ce-4fe0-bc5e-3e175d8735dd",
+      "image_ids": [
+        "6dbd0c6f77e99f055bc757ad3b50ff38db770ce658b4856e222751dfe32c911e.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605953698791464",
+      "fields": {
+        "air": null,
+        "cost": "3",
+        "earth": "2",
+        "fire": null,
+        "life": null,
+        "name": "Man Mountain Mattis",
+        "power": "3",
+        "rules": "Genesis -> Conjure a Grog here from your collection.\nProtected from Hangovers.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "A Unique Mortal drinks all under the table",
+        "water": null
+      },
+      "id": "7c1abee8-0fac-452b-a94c-588e649d5a71",
+      "image_ids": [
+        "7d54c4a79f0a519ea4b14f9e08bd361d22e204fbcce1e31d378f273b25bb8424.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605907133767824",
+      "fields": {
+        "air": null,
+        "cost": null,
         "earth": null,
         "fire": null,
         "life": null,
-        "name": "The Jade Monkey",
+        "name": null,
         "power": null,
-        "rules": "Other nearby artifacts can't be carried.",
+        "rules": null,
         "set": "Baldassare's Travels",
-        "type": "Artifact",
-        "typeline": "A Unique Relic, the object of all obsession",
+        "type": null,
+        "typeline": null,
         "water": null
       },
-      "id": "3ce1e2cc-4e37-4d44-8535-05f8555040d6",
+      "id": "41c30392-60ea-4e54-9086-4e8cddf527a2",
       "image_ids": [
-        "7d2ed4bf9e5288dc2f8b21f219a99b9f1cc34f3b1c9f436f11ccfb4582d287da.png"
+        "b9d51da9d024dfb9a4bc5b3eff2c774d24a671ef6972489a0380c5b53e589a5a.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605921343799326",
+      "fields": {
+        "air": "1",
+        "cost": null,
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Mirador",
+        "power": null,
+        "rules": "Back Row- Other back row sites are silenced.",
+        "set": "Baldassare's Travels",
+        "type": "Site",
+        "typeline": "A Unique Site beneath a hundred years of snow",
+        "water": null
+      },
+      "id": "543e8ecd-002a-4979-9b34-077094e7a1d4",
+      "image_ids": [
+        "4c69fe21043e3c05118751e470405841ad2a6df48081c477d878fc3d5e905be9.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605958882828298",
+      "fields": {
+        "air": null,
+        "cost": "3",
+        "earth": null,
+        "fire": "1",
+        "life": null,
+        "name": "Hammer-for-Hire",
+        "power": "4",
+        "rules": "As an additional cast to cast Hammer-for-Hire, sacrifice an artifact.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "An Exceptional Mortal, paid to raid",
+        "water": null
+      },
+      "id": "7d635ca2-13f0-409f-9052-6294f9e4c107",
+      "image_ids": [
+        "1aab6c6d811de50f809ada9280f111eb0f513f6d65fb6ac636804d5c35bca5e7.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605983817965588",
+      "fields": {
+        "air": null,
+        "cost": "5",
+        "earth": null,
+        "fire": "2",
+        "life": null,
+        "name": "Don Quixote",
+        "power": "3/2",
+        "rules": "Charge, Lance\nDeals double damage to Giants and Windmills.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "A Unique Mortal knight of lost virtues",
+        "water": null
+      },
+      "id": "8598a0fb-932f-4fbb-9bb9-2fca8d999618",
+      "image_ids": [
+        "5c788218563b0b2833c45ce059a01a89fc847a34003acf3a50959854fb32d8de.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605988393951284",
+      "fields": {
+        "air": null,
+        "cost": "3",
+        "earth": null,
+        "fire": "2",
+        "life": null,
+        "name": "Sinbad",
+        "power": "3",
+        "rules": "Genesis -> If you've summoned Sinbad before, conjure five Treasure tokens here.\nDeathrite -> Sinbad escapes to his owner's spellbook. Shuffle it.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "A Unique Mortal, back from certain doom",
+        "water": null
+      },
+      "id": "9e5a955a-d35d-4f86-803c-a1debb2cacd3",
+      "image_ids": [
+        "76d8b4de84a16cadcb23750d840e0a314dc89e5e9843a04780d68eccc11b6f26.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606004621705216",
+      "fields": {
+        "air": "2",
+        "cost": "3",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Flying Machine",
+        "power": "4",
+        "rules": "Airborne\nDies to any damage.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "Ordinary Mortals in fragile flight",
+        "water": null
+      },
+      "id": "c03de34c-a31e-44ac-a829-35d5e85b6d60",
+      "image_ids": [
+        "7620ea4e5ca76087dc6a24ac3dd97348dc4989d32fd023d52d70b3fed43e9b09.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606012460859392",
+      "fields": {
+        "air": null,
+        "cost": null,
+        "earth": "1",
+        "fire": null,
+        "life": null,
+        "name": "Last Bastion of Albespine",
+        "power": null,
+        "rules": "🜃🜃🜃 - When you reach Death's Door, summon Foot Soldiers atop sites in this row.",
+        "set": "Baldassare's Travels",
+        "type": "Site",
+        "typeline": "A Unique Site holds the line",
+        "water": null
+      },
+      "id": "d1e55df7-3b74-4a5b-b94b-2607c3848da3",
+      "image_ids": [
+        "aa8702bdc6f83437b27ebb3a1977a6d19043bc9954bfeec0a47f9e01eccd903a.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605967959556198",
+      "fields": {
+        "air": null,
+        "cost": "3",
+        "earth": null,
+        "fire": "1",
+        "life": null,
+        "name": "Ogre Chef",
+        "power": "3",
+        "rules": "Genesis -> Banish all dead Beasts into a stew. Nearby allies eat it to gain +1 power until your next turn.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "An Exceptional Giant turns pests to potage",
+        "water": null
+      },
+      "id": "840ad14f-f840-45a4-a309-0bf25df89716",
+      "image_ids": [
+        "2d290a6cf7daf620d7f5bbb12e414fa919df9e09c302d26a0067db040a4552c8.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606024712556655",
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "2",
+        "earth": null,
+        "fire": "1",
+        "life": null,
+        "name": "Undari Guide",
+        "power": "2",
+        "rules": "Allies in this column are Protected from sites.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "An Ordinary Mortal blazes a reluctant trail",
+        "water": null
+      },
+      "id": "f381b707-d7d5-449b-a0fb-14112a3429c9",
+      "image_ids": [
+        "0948154180a804b10c2eaab7dd7f7f8610404ed0da925df2f7376a0ce503907a.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605925194170490",
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "8",
+        "earth": "1",
+        "fire": null,
+        "life": null,
+        "name": "Krampus Crew",
+        "power": "6",
+        "rules": "You may sacrifice treasures,\nto lighten their due.\nSave two mana for each,\nWhy not give up a few?",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "Exceptional Giants with coin in view",
+        "water": null
+      },
+      "id": "582bb210-d75e-4275-8ea7-f5029867c977",
+      "image_ids": [
+        "7b5f99f791b66cb1c600ae1e252da7a8d1e8b635d87435ac699b741b28d58b28.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605991841800192",
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "3",
+        "earth": "1",
+        "fire": null,
+        "life": null,
+        "name": "Face-belly Blemmyes",
+        "power": "3",
+        "rules": "Protected from sites and magic.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "Exceptional Mortals are built different",
+        "water": null
+      },
+      "id": "a5c31d2c-3911-48aa-baec-b9a98192aa43",
+      "image_ids": [
+        "5f6a9a921e1bc2020e6b1145f1c3e6ed94c9f1bcd2189f109832914c4770f024.png"
       ]
     },
     {
@@ -178,46 +595,47 @@
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549896842612779",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605916893904897",
       "fields": {
         "additional_fields": {},
         "air": null,
         "cost": "5",
-        "earth": null,
+        "earth": "3",
         "fire": null,
         "life": null,
-        "name": "Tandoraz",
-        "power": "5",
-        "rules": "Submerge, Waterbound\nMay attack enemies from one step away.",
+        "name": "Gashadokuro",
+        "power": "0",
+        "rules": "Genesis -> Banishes all dead minions, then Gashadokuro permanently gains power equal to the number banished.",
         "set": "Baldassare's Travels",
         "type": "Minion",
-        "typeline": "An Exceptional Beast, neck gone long",
-        "water": "3"
+        "typeline": "A Unique Undead Giant, gachi gachi!",
+        "water": null
       },
-      "id": "4186f5dc-94fd-4727-a3a3-5c3ffdbb05b2",
+      "id": "5048670c-e698-4b44-9dfc-7d056ec2b0c4",
       "image_ids": [
-        "33e697d51e4fe872ae716a4a7018a043e5c4ee49b8bb632029165c6ef5f6816b.png"
+        "4f6dcbde32c6eb39a8f9aed7e8733d451b8efdfc3ef6a42463559e605727cec1.png"
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605907133767824",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605935248052364",
       "fields": {
+        "additional_fields": {},
         "air": null,
-        "cost": null,
+        "cost": "7",
         "earth": null,
-        "fire": null,
+        "fire": "2",
         "life": null,
-        "name": null,
-        "power": null,
-        "rules": null,
+        "name": "Spawn of Zahhak",
+        "power": "6",
+        "rules": "Burrowing\nMay be cast to any site, destroying it.",
         "set": "Baldassare's Travels",
-        "type": null,
-        "typeline": null,
+        "type": "Minion",
+        "typeline": "An Elite Monster of ruin made manifest",
         "water": null
       },
-      "id": "41c30392-60ea-4e54-9086-4e8cddf527a2",
+      "id": "79187c18-7db2-4406-8437-2f95c8df291c",
       "image_ids": [
-        "b9d51da9d024dfb9a4bc5b3eff2c774d24a671ef6972489a0380c5b53e589a5a.png"
+        "b17da2b555a4438d2c1e0f96e9b496ed70391804dc8d0284333e3deb255cad12.png"
       ]
     },
     {
@@ -292,156 +710,25 @@
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605911919329331",
-      "fields": {
-        "air": null,
-        "cost": null,
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Treasure",
-        "power": null,
-        "rules": "At the start of your turn, bearer may sacrifice this and another artifact they carry to draw a spell.",
-        "set": "Baldassare's Travels",
-        "type": "Artifact",
-        "typeline": "An Ordinary Relic, the chase is on!",
-        "water": null
-      },
-      "id": "48c3a9c2-57f0-45d1-b292-759f155728f7",
-      "image_ids": [
-        "5f919914575cdcb5449170d01f199d0667a210975b9a516fefe85eb5e4e4c57d.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605916893904897",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549968774926386",
       "fields": {
         "additional_fields": {},
         "air": null,
-        "cost": "5",
-        "earth": "3",
+        "cost": "4",
+        "earth": "2",
         "fire": null,
         "life": null,
-        "name": "Gashadokuro",
-        "power": "0",
-        "rules": "Genesis -> Banishes all dead minions, then Gashadokuro permanently gains power equal to the number banished.",
+        "name": "Oroki Sloth",
+        "power": "5",
+        "rules": "Can't move to attack or defend",
         "set": "Baldassare's Travels",
         "type": "Minion",
-        "typeline": "A Unique Undead Giant, gachi gachi!",
+        "typeline": "An Ordinary Beast in no hurry at all",
         "water": null
       },
-      "id": "5048670c-e698-4b44-9dfc-7d056ec2b0c4",
+      "id": "b19b2b0d-6ae7-41c0-a9cd-4a5df5fb90c5",
       "image_ids": [
-        "4f6dcbde32c6eb39a8f9aed7e8733d451b8efdfc3ef6a42463559e605727cec1.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605921343799326",
-      "fields": {
-        "air": "1",
-        "cost": null,
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Mirador",
-        "power": null,
-        "rules": "Back Row- Other back row sites are silenced.",
-        "set": "Baldassare's Travels",
-        "type": "Site",
-        "typeline": "A Unique Site beneath a hundred years of snow",
-        "water": null
-      },
-      "id": "543e8ecd-002a-4979-9b34-077094e7a1d4",
-      "image_ids": [
-        "4c69fe21043e3c05118751e470405841ad2a6df48081c477d878fc3d5e905be9.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605925194170490",
-      "fields": {
-        "additional_fields": {},
-        "air": null,
-        "cost": "8",
-        "earth": "1",
-        "fire": null,
-        "life": null,
-        "name": "Krampus Crew",
-        "power": "6",
-        "rules": "You may sacrifice treasures,\nto lighten their due.\nSave two mana for each,\nWhy not give up a few?",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "Exceptional Giants with coin in view",
-        "water": null
-      },
-      "id": "582bb210-d75e-4275-8ea7-f5029867c977",
-      "image_ids": [
-        "7b5f99f791b66cb1c600ae1e252da7a8d1e8b635d87435ac699b741b28d58b28.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605929744990329",
-      "fields": {
-        "air": null,
-        "cost": "2",
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Baron of Felbog",
-        "power": "2",
-        "rules": null,
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "Unique Beast raises them right",
-        "water": "1"
-      },
-      "id": "64a713d8-3419-4c5d-ad1e-727613f8b773",
-      "image_ids": [
-        "2533b7c9315624fe493fd065a905f0f7e3b34ebd1d19ac01bec428eee0dbaca1.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1576395607655059509",
-      "fields": {
-        "additional_fields": {},
-        "air": "99",
-        "cost": null,
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Nelly Bly",
-        "power": "2",
-        "rules": "...st and Far West ...\n\n... circumnavigate the realm ... goal, draw three spells.",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": null,
-        "water": null
-      },
-      "id": "657e829d-3696-4a70-8090-6e1cb4c53b9b",
-      "image_ids": [
-        "06a675ec23f633b60820530566b545c1c96385fb935469fc988eaa5ebb6ec406.png",
-        "7000762ce1aff44e8eeadffcfc0a342199f1e6ddc9368b4b8ae18d95760c2afc.png",
-        "3890050929c63ec9e3d5ed5a8b874d33f62922f3e538ebe57385a509bd1e7466.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549906816794684",
-      "fields": {
-        "additional_fields": {},
-        "air": null,
-        "cost": "2",
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Treasure Map",
-        "power": null,
-        "rules": null,
-        "set": "Baldassare's Travels",
-        "type": null,
-        "typeline": null,
-        "water": null
-      },
-      "id": "65f289bf-3532-4282-9bad-85232bb5ef46",
-      "image_ids": [
-        "082cc188c7bc8d53336f064fc3dd9fd455cd108ac9861246387e9253808df76c.png"
+        "4e23eb0e8c90beac8cafaf87cdd779dddb3ea26e422ce937bab6829b6b101812.png"
       ]
     },
     {
@@ -467,262 +754,117 @@
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606288332824616",
-      "fields": {
-        "air": null,
-        "cost": "3",
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Broadside",
-        "power": null,
-        "rules": null,
-        "set": "Baldassare's Travels",
-        "type": "Magic",
-        "typeline": null,
-        "water": "1"
-      },
-      "id": "6d1f8073-c065-4918-8f3a-5b402c05414b",
-      "image_ids": [
-        "66444e097e375f25b74d31433ebececf7ae088a1b71c806d5f310176ecadee4d.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605935248052364",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549886939992186",
       "fields": {
         "additional_fields": {},
         "air": null,
-        "cost": "7",
+        "cost": "2",
         "earth": null,
-        "fire": "2",
+        "fire": null,
         "life": null,
-        "name": "Spawn of Zahhak",
-        "power": "6",
-        "rules": "Burrowing\nMay be cast to any site, destroying it.",
+        "name": "Sing-song Siren",
+        "power": "2",
+        "rules": "Submerge\nOnce on ???",
         "set": "Baldassare's Travels",
         "type": "Minion",
-        "typeline": "An Elite Monster of ruin made manifest",
-        "water": null
+        "typeline": "An Exceptional Fae grows her fanbase",
+        "water": "2"
       },
-      "id": "79187c18-7db2-4406-8437-2f95c8df291c",
+      "id": "33b4570a-5166-4714-86da-12024b61683b",
       "image_ids": [
-        "b17da2b555a4438d2c1e0f96e9b496ed70391804dc8d0284333e3deb255cad12.png"
+        "e7e248f144479050e3d93899b30a381374c75cfdd6799c32e6b8e0b44c5ea03a.png"
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605938842570855",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549978468089866",
       "fields": {
-        "air": null,
-        "cost": "6",
-        "earth": null,
-        "fire": "2",
-        "life": null,
-        "name": "Zanth",
-        "power": "7",
-        "rules": "Can't carry anything",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "An Elite Beast ???",
-        "water": null
-      },
-      "id": "79f1bf4f-c4f3-415c-84e1-a2d1c4ed0717",
-      "image_ids": [
-        "b5e0f7c7ddfef4d5c5c908736d135a91f92f5e592dca0fc6103538728d87d355.png",
-        "68b8ff8f416c32d6bec00a22d2e739b4013089562e1733b3bae65f46d7b5bc8b.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605945721356298",
-      "fields": {
-        "air": null,
+        "additional_fields": {},
+        "air": "1",
         "cost": "4",
         "earth": null,
         "fire": null,
         "life": null,
-        "name": "Walk the Plank",
-        "power": null,
-        "rules": "May be cast by any ally.\nPush target adjacent minion one step away, then submerge it if able.",
-        "set": "Baldassare's Travels",
-        "type": "Magic",
-        "typeline": "Ordinary Magic and punishing plunge",
-        "water": "1"
-      },
-      "id": "7ad4d7ce-3933-42f0-92ec-cb41ae31cb1b",
-      "image_ids": [
-        "2e046248befcfc2f0ea5b61c271eefa8c40e846568efd657c40f025107f11802.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605953698791464",
-      "fields": {
-        "air": null,
-        "cost": "3",
-        "earth": "2",
-        "fire": null,
-        "life": null,
-        "name": "Man Mountain Mattis",
-        "power": "3",
-        "rules": "Genesis -> Conjure a Grog here from your collection.\nProtected from Hangovers.",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "A Unique Mortal drinks all under the table",
-        "water": null
-      },
-      "id": "7c1abee8-0fac-452b-a94c-588e649d5a71",
-      "image_ids": [
-        "7d54c4a79f0a519ea4b14f9e08bd361d22e204fbcce1e31d378f273b25bb8424.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605958882828298",
-      "fields": {
-        "air": null,
-        "cost": "3",
-        "earth": null,
-        "fire": "1",
-        "life": null,
-        "name": "Hammer-for-Hire",
+        "name": "Whisperwomp",
         "power": "4",
-        "rules": "As an additional cast to cast Hammer-for-Hire, sacrifice an artifact.",
+        "rules": "Genesis -> Your opponent may disarm a Trap, or look at your hand.",
         "set": "Baldassare's Travels",
         "type": "Minion",
-        "typeline": "An Exceptional Mortal, paid to raid",
+        "typeline": "An Exceptional Giant spills the beans",
         "water": null
       },
-      "id": "7d635ca2-13f0-409f-9052-6294f9e4c107",
+      "id": "cdd877ab-0b6b-4d3a-abdb-0d4ca9d31451",
       "image_ids": [
-        "1aab6c6d811de50f809ada9280f111eb0f513f6d65fb6ac636804d5c35bca5e7.png"
+        "031cdd861acc785566f57667d388f3dca199832a0b74fac1836280574654f914.png"
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605963467460638",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549956397408398",
       "fields": {
-        "air": null,
-        "cost": "2",
-        "earth": "1",
-        "fire": null,
-        "life": null,
-        "name": "Enbiggen",
-        "power": null,
-        "rules": "Until your next turn, a minion gains +3 power and is immobile.",
-        "set": "Baldassare's Travels",
-        "type": "Magic",
-        "typeline": "Ordinary Magic grows out of bounds",
-        "water": null
-      },
-      "id": "7deda782-f8ce-4fe0-bc5e-3e175d8735dd",
-      "image_ids": [
-        "6dbd0c6f77e99f055bc757ad3b50ff38db770ce658b4856e222751dfe32c911e.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605967959556198",
-      "fields": {
-        "air": null,
-        "cost": "3",
-        "earth": null,
-        "fire": "1",
-        "life": null,
-        "name": "Ogre Chef",
-        "power": "3",
-        "rules": "Genesis -> Banish all dead Beasts into a stew. Nearby allies eat it to gain +1 power until your next turn.",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "An Exceptional Giant turns pests to potage",
-        "water": null
-      },
-      "id": "840ad14f-f840-45a4-a309-0bf25df89716",
-      "image_ids": [
-        "2d290a6cf7daf620d7f5bbb12e414fa919df9e09c302d26a0067db040a4552c8.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605973168754750",
-      "fields": {
-        "air": null,
-        "cost": "3",
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Pirates",
-        "power": "3",
-        "rules": "Genesis -> Conjure a Treasure token atop an enemy site.",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "Ordinary Mortals wake and want it back",
-        "water": "1"
-      },
-      "id": "84c9fabb-ebdb-49bc-89b4-35630a8015fe",
-      "image_ids": [
-        "7e89c8b02e5a62ed7c94d2047fe4b3ede31de8a79478a79151a2ee9e78790de7.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605979380514816",
-      "fields": {
-        "air": null,
+        "additional_fields": {},
+        "air": "1",
         "cost": null,
         "earth": null,
-        "fire": "1",
+        "fire": null,
         "life": null,
-        "name": "Eastern Outpust",
+        "name": null,
         "power": null,
-        "rules": "May be played to any void in the Far East.",
+        "rules": null,
         "set": "Baldassare's Travels",
-        "type": "Site",
-        "typeline": "An Ordinary Site of sun-dried provisions",
+        "type": null,
+        "typeline": null,
         "water": null
       },
-      "id": "855ec1c7-47b3-44c2-a978-9854d8eb4e36",
+      "id": "a950b0d6-f634-44d5-b490-132765cdba1e",
       "image_ids": [
-        "5050187e2f846b43b4b8a4454fb3a05b0584c940584a16752c9f9e2c0280a0e7.png"
+        "9cf7fa895a9ba1ea7c8ed012f525b000b2ef9fe22636637cb482f337779280f8.png"
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605983817965588",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549891545210970",
       "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "1",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "The Jade Monkey",
+        "power": null,
+        "rules": "Other nearby artifacts can't be carried.",
+        "set": "Baldassare's Travels",
+        "type": "Artifact",
+        "typeline": "A Unique Relic, the object of all obsession",
+        "water": null
+      },
+      "id": "3ce1e2cc-4e37-4d44-8535-05f8555040d6",
+      "image_ids": [
+        "7d2ed4bf9e5288dc2f8b21f219a99b9f1cc34f3b1c9f436f11ccfb4582d287da.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549896842612779",
+      "fields": {
+        "additional_fields": {},
         "air": null,
         "cost": "5",
         "earth": null,
-        "fire": "2",
-        "life": null,
-        "name": "Don Quixote",
-        "power": "3/2",
-        "rules": "Charge, Lance\nDeals double damage to Giants and Windmills.",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "A Unique Mortal knight of lost virtues",
-        "water": null
-      },
-      "id": "8598a0fb-932f-4fbb-9bb9-2fca8d999618",
-      "image_ids": [
-        "5c788218563b0b2833c45ce059a01a89fc847a34003acf3a50959854fb32d8de.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1576395616626409502",
-      "fields": {
-        "additional_fields": {},
-        "air": "2",
-        "cost": "3",
-        "earth": null,
         "fire": null,
         "life": null,
-        "name": "Zig Zag Dragon Fly",
-        "power": "3",
-        "rules": "Airborne, Movement +1\nCan only move diagonally.",
+        "name": "Tandoraz",
+        "power": "5",
+        "rules": "Submerge, Waterbound\nMay attack enemies from one step away.",
         "set": "Baldassare's Travels",
         "type": "Minion",
-        "typeline": "An Exceptional Beast buzzes ...",
-        "water": null
+        "typeline": "An Exceptional Beast, neck gone long",
+        "water": "3"
       },
-      "id": "8a055bb4-b468-45ad-9008-e91ff4c16814",
+      "id": "4186f5dc-94fd-4727-a3a3-5c3ffdbb05b2",
       "image_ids": [
-        "5db83795ddd9b46527983249f537a9ee0b022904e81802b7bca0cb06b9dd809e.png"
+        "33e697d51e4fe872ae716a4a7018a043e5c4ee49b8bb632029165c6ef5f6816b.png"
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549917554086008",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549882619732120",
       "fields": {
         "additional_fields": {},
         "air": "1",
@@ -730,39 +872,17 @@
         "earth": null,
         "fire": null,
         "life": null,
-        "name": "Imaginary Friend",
-        "power": "4",
-        "rules": "Stealth\nIf not adjacent to a small allied minion, return the Friend to its owner's hand.",
+        "name": "Spectral Sailors",
+        "power": "3",
+        "rules": "Voidwalk",
         "set": "Baldassare's Travels",
         "type": "Minion",
-        "typeline": "An Exceptional Spirit loyal to the lonely",
+        "typeline": "Ordinary Spirits sail winds of eternity",
         "water": null
       },
-      "id": "8a810e2e-38b1-4210-bae9-c48703359368",
+      "id": "26750148-37a2-4173-9e0d-bfc730072727",
       "image_ids": [
-        "5e09aef565bc6aa7a67b8734d7daebafbc1280cfcd0e70996a6c21927feb62a8.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549926269722794",
-      "fields": {
-        "additional_fields": {},
-        "air": null,
-        "cost": "3",
-        "earth": "2",
-        "fire": null,
-        "life": null,
-        "name": "Chosen One",
-        "power": null,
-        "rules": "Choose an Ordinary Mortal to become Unique. For the rest of the game, it has \"At the end of your turn, gain Ward or +1 power permanently.\"",
-        "set": "Baldassare's Travels",
-        "type": "Magic",
-        "typeline": "A higher power intervenes by Unique Magic",
-        "water": null
-      },
-      "id": "8c0936c5-ce3b-405c-9b84-069f6a6dcc47",
-      "image_ids": [
-        "631cde6f5b502966ff7ab0d50fd04ba3653ed2bc0d37887b4a814b4e89087149.png"
+        "ea7f7f3d97bb3e317f6931433eb8da1439fe9086849c59ebc38aaebad63af2db.png"
       ]
     },
     {
@@ -811,6 +931,50 @@
       ]
     },
     {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549917554086008",
+      "fields": {
+        "additional_fields": {},
+        "air": "1",
+        "cost": "3",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Imaginary Friend",
+        "power": "4",
+        "rules": "Stealth\nIf not adjacent to a small allied minion, return the Friend to its owner's hand.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "An Exceptional Spirit loyal to the lonely",
+        "water": null
+      },
+      "id": "8a810e2e-38b1-4210-bae9-c48703359368",
+      "image_ids": [
+        "5e09aef565bc6aa7a67b8734d7daebafbc1280cfcd0e70996a6c21927feb62a8.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549926269722794",
+      "fields": {
+        "additional_fields": {},
+        "air": null,
+        "cost": "3",
+        "earth": "2",
+        "fire": null,
+        "life": null,
+        "name": "Chosen One",
+        "power": null,
+        "rules": "Choose an Ordinary Mortal to become Unique. For the rest of the game, it has \"At the end of your turn, gain Ward or +1 power permanently.\"",
+        "set": "Baldassare's Travels",
+        "type": "Magic",
+        "typeline": "A higher power intervenes by Unique Magic",
+        "water": null
+      },
+      "id": "8c0936c5-ce3b-405c-9b84-069f6a6dcc47",
+      "image_ids": [
+        "631cde6f5b502966ff7ab0d50fd04ba3653ed2bc0d37887b4a814b4e89087149.png"
+      ]
+    },
+    {
       "discussion_url": "https://discord.com/channels/1319120227643949211/1577549944586240010",
       "fields": {
         "additional_fields": {},
@@ -833,72 +997,7 @@
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605988393951284",
-      "fields": {
-        "air": null,
-        "cost": "3",
-        "earth": null,
-        "fire": "2",
-        "life": null,
-        "name": "Sinbad",
-        "power": "3",
-        "rules": "Genesis -> If you've summoned Sinbad before, conjure five Treasure tokens here.\nDeathrite -> Sinbad escapes to his owner's spellbook. Shuffle it.",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "A Unique Mortal, back from certain doom",
-        "water": null
-      },
-      "id": "9e5a955a-d35d-4f86-803c-a1debb2cacd3",
-      "image_ids": [
-        "76d8b4de84a16cadcb23750d840e0a314dc89e5e9843a04780d68eccc11b6f26.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605991841800192",
-      "fields": {
-        "additional_fields": {},
-        "air": null,
-        "cost": "3",
-        "earth": "1",
-        "fire": null,
-        "life": null,
-        "name": "Face-belly Blemmyes",
-        "power": "3",
-        "rules": "Protected from sites and magic.",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "Exceptional Mortals are built different",
-        "water": null
-      },
-      "id": "a5c31d2c-3911-48aa-baec-b9a98192aa43",
-      "image_ids": [
-        "5f6a9a921e1bc2020e6b1145f1c3e6ed94c9f1bcd2189f109832914c4770f024.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549956397408398",
-      "fields": {
-        "additional_fields": {},
-        "air": "1",
-        "cost": null,
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": null,
-        "power": null,
-        "rules": null,
-        "set": "Baldassare's Travels",
-        "type": null,
-        "typeline": null,
-        "water": null
-      },
-      "id": "a950b0d6-f634-44d5-b490-132765cdba1e",
-      "image_ids": [
-        "9cf7fa895a9ba1ea7c8ed012f525b000b2ef9fe22636637cb482f337779280f8.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1576390979186065498",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549906816794684",
       "fields": {
         "additional_fields": {},
         "air": null,
@@ -906,39 +1005,17 @@
         "earth": null,
         "fire": null,
         "life": null,
-        "name": "Poison Dart Frogs",
-        "power": "2",
-        "rules": "Genesis -> May deal 1 damage to an adjacent minion, disabling it until your next turn.",
+        "name": "Treasure Map",
+        "power": null,
+        "rules": null,
         "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "Exceptional Beasts of puff puff paralysis.",
-        "water": "1"
-      },
-      "id": "aec2e922-87e2-4c23-90bb-cdf814e320ad",
-      "image_ids": [
-        "a1dc00ce559a8578dbae2010bf164aff22e42108e6e6bb0fc2945f52bf46abba.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549968774926386",
-      "fields": {
-        "additional_fields": {},
-        "air": null,
-        "cost": "4",
-        "earth": "2",
-        "fire": null,
-        "life": null,
-        "name": "Oroki Sloth",
-        "power": "5",
-        "rules": "Can't move to attack or defend",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "An Ordinary Beast in no hurry at all",
+        "type": null,
+        "typeline": null,
         "water": null
       },
-      "id": "b19b2b0d-6ae7-41c0-a9cd-4a5df5fb90c5",
+      "id": "65f289bf-3532-4282-9bad-85232bb5ef46",
       "image_ids": [
-        "4e23eb0e8c90beac8cafaf87cdd779dddb3ea26e422ce937bab6829b6b101812.png"
+        "082cc188c7bc8d53336f064fc3dd9fd455cd108ac9861246387e9253808df76c.png"
       ]
     },
     {
@@ -964,67 +1041,25 @@
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606004621705216",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1576390979186065498",
       "fields": {
-        "air": "2",
-        "cost": "3",
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Flying Machine",
-        "power": "4",
-        "rules": "Airborne\nDies to any damage.",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "Ordinary Mortals in fragile flight",
-        "water": null
-      },
-      "id": "c03de34c-a31e-44ac-a829-35d5e85b6d60",
-      "image_ids": [
-        "7620ea4e5ca76087dc6a24ac3dd97348dc4989d32fd023d52d70b3fed43e9b09.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606007973093446",
-      "fields": {
-        "air": "2",
+        "additional_fields": {},
+        "air": null,
         "cost": "2",
         "earth": null,
         "fire": null,
         "life": null,
-        "name": "Grand Heist",
-        "power": null,
-        "rules": "Up to five allied minions each gain a different specialty: +1 Power, Ranged, Stealth, Ward, or Protected from sites.",
-        "set": "Baldassare's Travels",
-        "type": "Magic",
-        "typeline": "Unique Magic seeks a certain set of skills",
-        "water": null
-      },
-      "id": "c94fe332-e926-4976-acdd-2d89fe37fc05",
-      "image_ids": [
-        "4ebcac010d185ff04c53e5f621f6ed0a079c2b7c704a6b7301e5fd8751d1be13.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549978468089866",
-      "fields": {
-        "additional_fields": {},
-        "air": "1",
-        "cost": "4",
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Whisperwomp",
-        "power": "4",
-        "rules": "Genesis -> Your opponent may disarm a Trap, or look at your hand.",
+        "name": "Poison Dart Frogs",
+        "power": "2",
+        "rules": "Genesis -> May deal 1 damage to an adjacent minion, disabling it until your next turn.",
         "set": "Baldassare's Travels",
         "type": "Minion",
-        "typeline": "An Exceptional Giant spills the beans",
-        "water": null
+        "typeline": "Exceptional Beasts of puff puff paralysis.",
+        "water": "1"
       },
-      "id": "cdd877ab-0b6b-4d3a-abdb-0d4ca9d31451",
+      "id": "aec2e922-87e2-4c23-90bb-cdf814e320ad",
       "image_ids": [
-        "031cdd861acc785566f57667d388f3dca199832a0b74fac1836280574654f914.png"
+        "a1dc00ce559a8578dbae2010bf164aff22e42108e6e6bb0fc2945f52bf46abba.png"
       ]
     },
     {
@@ -1053,6 +1088,75 @@
       ]
     },
     {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1576395600830922804",
+      "fields": {
+        "additional_fields": {},
+        "air": "1",
+        "cost": null,
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "A very Little House",
+        "power": null,
+        "rules": "Once per game, your Avatar may return home.",
+        "set": "Baldassare's Travels",
+        "type": "Site",
+        "typeline": "A Unique Site where the journey began",
+        "water": null
+      },
+      "id": "24410265-df1e-4611-9b0f-0b48e0b72cb2",
+      "image_ids": [
+        "2413d9a99534a58346a38c0843b778170fbd3e82576e22e9658de84db6442af2.png",
+        "48189ee01869d188e5bbb6c4ebe329468765c0419ee958e36e09e58259510689.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1576395607655059509",
+      "fields": {
+        "additional_fields": {},
+        "air": "99",
+        "cost": null,
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Nelly Bly",
+        "power": "2",
+        "rules": "...st and Far West ...\n\n... circumnavigate the realm ... goal, draw three spells.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": null,
+        "water": null
+      },
+      "id": "657e829d-3696-4a70-8090-6e1cb4c53b9b",
+      "image_ids": [
+        "06a675ec23f633b60820530566b545c1c96385fb935469fc988eaa5ebb6ec406.png",
+        "7000762ce1aff44e8eeadffcfc0a342199f1e6ddc9368b4b8ae18d95760c2afc.png",
+        "3890050929c63ec9e3d5ed5a8b874d33f62922f3e538ebe57385a509bd1e7466.png"
+      ]
+    },
+    {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1576395616626409502",
+      "fields": {
+        "additional_fields": {},
+        "air": "2",
+        "cost": "3",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Zig Zag Dragon Fly",
+        "power": "3",
+        "rules": "Airborne, Movement +1\nCan only move diagonally.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "An Exceptional Beast buzzes ...",
+        "water": null
+      },
+      "id": "8a055bb4-b468-45ad-9008-e91ff4c16814",
+      "image_ids": [
+        "5db83795ddd9b46527983249f537a9ee0b022904e81802b7bca0cb06b9dd809e.png"
+      ]
+    },
+    {
       "discussion_url": "https://discord.com/channels/1319120227643949211/1576395625862266952",
       "fields": {
         "additional_fields": {},
@@ -1072,91 +1176,6 @@
       "id": "d110e722-47e2-4fe3-be72-f7ac35283186",
       "image_ids": [
         "1ea6952174ee30cbaccb057299beab1c9d1c29883a63680735fbd862ca1d2abb.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606012460859392",
-      "fields": {
-        "air": null,
-        "cost": null,
-        "earth": "1",
-        "fire": null,
-        "life": null,
-        "name": "Last Bastion of Albespine",
-        "power": null,
-        "rules": "🜃🜃🜃 - When you reach Death's Door, summon Foot Soldiers atop sites in this row.",
-        "set": "Baldassare's Travels",
-        "type": "Site",
-        "typeline": "A Unique Site holds the line",
-        "water": null
-      },
-      "id": "d1e55df7-3b74-4a5b-b94b-2607c3848da3",
-      "image_ids": [
-        "aa8702bdc6f83437b27ebb3a1977a6d19043bc9954bfeec0a47f9e01eccd903a.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606016542052373",
-      "fields": {
-        "air": null,
-        "cost": null,
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Slipstream",
-        "power": null,
-        "rules": "Trap 1 -> Pull in a unit from an adjacent site.",
-        "set": "Baldassare's Travels",
-        "type": "Site",
-        "typeline": "An Ordinary Site of tidal-gaah-sploosh!",
-        "water": "1"
-      },
-      "id": "d4b9a4d8-4af1-4bd7-a774-225f4896434a",
-      "image_ids": [
-        "294df9bf52babbaff42ce2572dc6f900cec97ae946b03d08520b30ff4a018392.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606020941742110",
-      "fields": {
-        "air": null,
-        "cost": "6",
-        "earth": null,
-        "fire": "3",
-        "life": null,
-        "name": "Remulus Immortals",
-        "power": "4",
-        "rules": "Deathrite -> Resummin them a step eastward, if able, or banish them.",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "Unique Mortals sprung from Dragon teeth",
-        "water": null
-      },
-      "id": "e6294928-e132-4dfb-b72e-934500ac15ec",
-      "image_ids": [
-        "522ad2297acd310d67b32659d052e4a8cb7cfeb4a973da36c0f3a2bfcf869436.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606024712556655",
-      "fields": {
-        "additional_fields": {},
-        "air": null,
-        "cost": "2",
-        "earth": null,
-        "fire": "1",
-        "life": null,
-        "name": "Undari Guide",
-        "power": "2",
-        "rules": "Allies in this column are Protected from sites.",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "An Ordinary Mortal blazes a reluctant trail",
-        "water": null
-      },
-      "id": "f381b707-d7d5-449b-a0fb-14112a3429c9",
-      "image_ids": [
-        "0948154180a804b10c2eaab7dd7f7f8610404ed0da925df2f7376a0ce503907a.png"
       ]
     },
     {
@@ -1188,45 +1207,26 @@
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606029942849576",
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1576395605117378721",
       "fields": {
+        "additional_fields": {},
         "air": null,
         "cost": null,
         "earth": null,
-        "fire": null,
+        "fire": "1",
         "life": null,
-        "name": "Eye of the Storm",
+        "name": "Endless Desert",
         "power": null,
-        "rules": "Trap 4 -> Return all surrounding minions and artifacts to their owner's hand.",
+        "rules": "Far East Genesis -> Draw a Site",
         "set": "Baldassare's Travels",
         "type": "Site",
-        "typeline": "A Unique Site of eerie reprive",
-        "water": "1"
-      },
-      "id": "fd1f3e87-93ef-4cc6-9a4c-c95983ffaaef",
-      "image_ids": [
-        "65214e023c69be3258edeff457d08cb21815bf9936f54c993f1941c659ce9021.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577606035550642198",
-      "fields": {
-        "air": "1",
-        "cost": "4",
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Farabout Explorers",
-        "power": "4",
-        "rules": "Must be cast to the Far East or Far West, and may move as if they were connected.",
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "Ordinary Mortals press farther still",
+        "typeline": "An Exceptional Site of ???",
         "water": null
       },
-      "id": "ff1db394-3a68-4db4-9bcb-93c992222400",
+      "id": "2a0b37f0-1565-46cf-aabd-dc11992871fe",
       "image_ids": [
-        "41964c2df5ec6cd843a686a44c940e66d0bd0c486177984524a6e38e642d4200.png"
+        "2f30e4ac2490729a75d08e037ebd581cbd8797f631f80293ed28ebf666d4cb73.png",
+        "ae6ce23aa1faa19ab6213f79e08ab8b1acb370a4e69da64006de367fb171ed68.png"
       ]
     }
   ],

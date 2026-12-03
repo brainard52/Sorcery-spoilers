@@ -1,0 +1,35 @@
+@font-face {
+  font-family: "Fantaisie Artistique";
+  src: url("fonts/FantaisieArtistique.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Cambria;
+  src: local("Cambria"), url("fonts/Cambria-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Cambria;
+  src: local("Cambria Bold"), url("fonts/Cambria-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Cambria;
+  src: local("Cambria Italic"), url("fonts/Cambria-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: Cambria;
+  src: local("Cambria Bold Italic"), url("fonts/Cambria-BoldItalic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

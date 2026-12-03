@@ -1,6 +1,70 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Sorcery: Contested Realm card reveals and released-set archive."><title>Sorcery Spoilers</title><link rel="stylesheet" href="public.css?v=71a22ad678c7"><link rel="stylesheet" href="damage-grids.css?v=c2c150f183fb"><script src="damage-grids.js?v=ce419175310d" defer></script><script src="public.js?v=292617c7939f" defer></script></head>
-<body class="public" data-view="current"><header class="site-header"><a class="brand" href="./">Sorcery Spoilers</a><nav aria-label="Public pages"><a id="view-current" href="./" aria-current="page">Current spoilers</a><a id="view-archive" href="archive.html">Archive</a><a class="community-link" href="https://discord.com/channels/1319120227643949211/1576312827096858674/1576312827096858674" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.317 4.37a19.792 19.792 0 0 0-4.885-1.515c-.211.375-.457.88-.627 1.28a18.417 18.417 0 0 0-5.423 0 13.58 13.58 0 0 0-.635-1.28A19.736 19.736 0 0 0 3.86 4.37C.77 8.94-.069 13.397.351 17.79a19.9 19.9 0 0 0 5.993 3.03c.483-.659.914-1.358 1.286-2.095a12.94 12.94 0 0 1-2.026-.983c.17-.125.337-.254.498-.386 3.907 1.827 8.152 1.827 12.013 0 .163.133.33.262.498.386-.644.386-1.326.715-2.029.984.372.735.802 1.435 1.286 2.094a19.857 19.857 0 0 0 5.998-3.03c.493-5.093-.842-9.509-3.55-13.42ZM8.02 15.108c-1.173 0-2.135-1.076-2.135-2.386 0-1.31.941-2.387 2.135-2.387 1.193 0 2.155 1.076 2.135 2.387 0 1.31-.942 2.386-2.135 2.386Zm7.975 0c-1.173 0-2.135-1.076-2.135-2.386 0-1.31.941-2.387 2.135-2.387 1.193 0 2.155 1.076 2.135 2.387 0 1.31-.942 2.386-2.135 2.386Z"/></svg><span>Discuss on Sorcerer's Summit</span></a></nav></header>
-<main><div class="public-header"><p id="stats">Loading…</p></div><section id="gallery"><div class="results-bar"><span id="result-count" class="muted" aria-live="polite"></span></div><div class="filters"><label>Search<input id="search" type="search" placeholder="Name, rules"></label><label>Set<select id="set"><option value="">All sets</option></select></label><label>Type<select id="type"><option value="">All types</option></select></label></div><div id="cards"></div><p id="empty" class="empty" hidden>No spoilers match.</p></section></main>
-<dialog id="detail" aria-labelledby="detail-title"><header class="dialog-header"><div><h2 id="detail-title"></h2><p id="detail-set"></p></div><button id="close-detail" class="close" aria-label="Close card details">Close</button></header><div id="detail-content"></div></dialog><footer>Unofficial Sorcery: Contested Realm card catalog.</footer></body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Current Sorcery: Contested Realm spoilers, card images and discussion links.">
+  <title>Sorcery Spoilers</title>
+  <link rel="preload" href="fonts/FantaisieArtistique.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preload" href="fonts/Cambria-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css?v=b118e3230fa3">
+  <link rel="stylesheet" href="public.css?v=22a60e5e4ac9">
+  <link rel="stylesheet" href="damage-grids.css?v=c2c150f183fb">
+  <script src="damage-grids.js?v=ce419175310d" defer></script>
+  <script src="public.js?v=a5f3b90a12ea" defer></script>
+</head>
+<body>
+  <div class="topbar" id="topbar">
+    <header class="site-header">
+      <h1><a href="./">Sorcery Spoilers</a></h1>
+      <button id="navigation-toggle" class="navigation-toggle" aria-label="Open navigation menu" aria-controls="header-links" aria-expanded="false"><span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span></button>
+      <nav id="header-links" class="header-links" aria-label="Catalog pages" hidden>
+        <a href="./" id="current-link" aria-current="page">Current spoilers</a>
+        <a href="archive.html" id="archive-link">Archive</a>
+        <a class="community-link" id="community-link" href="https://discord.com/channels/1319120227643949211/1576312827096858674/1576312827096858674" target="_blank" rel="noopener noreferrer"><img src="discord.svg" width="18" height="18" alt="" aria-hidden="true">Discuss on Sorcerer's Summit</a>
+      </nav>
+    </header>
+  </div>
+  <main id="main">
+    <section class="browse-toolbar" aria-label="Browse spoilers">
+      <div class="search-row">
+        <label class="search-label"><span class="sr-only">Search by card name or rules</span><input id="search" type="search" placeholder="Search cards or rules" autocomplete="off"></label>
+        <button id="filters-toggle" aria-controls="filters-panel" aria-expanded="false">Filters</button>
+        <div id="filters-panel" class="filters-panel">
+          <label>Set<select id="set"><option value="">All sets</option></select></label>
+          <label>Type<select id="type"><option value="">All types</option></select></label>
+          <button id="clear-filters" type="button">Clear</button>
+        </div>
+      </div>
+      <div class="browse-options">
+        <p id="result-count" role="status" aria-live="polite">Loading cards…</p>
+        <label class="sort-label"><span class="sr-only">Sort cards</span><select id="sort" aria-label="Sort cards"><option value="newest">Newest first</option><option value="name">Name A–Z</option></select></label>
+        <div class="view-switch" role="group" aria-label="Card layout"><button id="grid-view" aria-pressed="true">Grid</button><button id="reading-view" aria-pressed="false">Read</button></div>
+      </div>
+    </section>
+    <p class="archive-note" id="archive-note" hidden>Expand a released set to browse its cards.</p>
+    <div id="cards" class="cards-grid"></div>
+    <div id="empty" class="empty" hidden><p>No cards match these filters.</p><button id="empty-clear">Clear filters</button></div>
+  </main>
+  <footer class="site-footer">Unofficial Sorcery: Contested Realm card catalog.</footer>
+  <dialog id="reader" aria-labelledby="reader-title">
+    <header class="reader-header">
+      <div><h2 id="reader-title"></h2><p id="reader-set"></p></div>
+      <div class="reader-actions"><button id="copy-link">Copy link</button><button id="close-reader" aria-label="Close card details">Close</button></div>
+    </header>
+    <div class="reader-scroll" id="reader-scroll">
+      <div class="reader-layout">
+        <section class="reader-gallery" aria-label="Card images">
+          <a id="large-original" class="photo-stage" target="_blank" rel="noopener"><span id="large-photo" class="image-frame"></span></a>
+          <div class="image-navigation"><button id="previous-image" aria-label="Previous image">←</button><span id="image-position" role="status"></span><a id="original-link" target="_blank" rel="noopener">Open original</a><button id="next-image" aria-label="Next image">→</button></div>
+          <div id="image-thumbnails" class="image-thumbnails" aria-label="Choose card image"></div>
+        </section>
+        <section id="reader-fields" class="reader-fields" aria-label="Card details"></section>
+      </div>
+    </div>
+    <footer class="reader-navigation"><button id="previous-card">← Previous card</button><span id="card-position" role="status"></span><button id="next-card">Next card →</button></footer>
+  </dialog>
+  <p id="toast" role="status" aria-live="polite" hidden></p>
+</body>
+</html>
