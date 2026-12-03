@@ -57,6 +57,7 @@ function updateView(){
  for(const key of["set","type"]){const previous=$(key).value;$(key).replaceChildren(new Option(key==="set"?"All sets":"All types",""));for(const value of[...new Set(scoped.map(c=>c.fields[key]).filter(Boolean))].sort())$(key).add(new Option(value,value));if([...$(key).options].some(o=>o.value===previous))$(key).value=previous;}render();
 }
 function render(){
+ if(!catalog)return;
  const query=$("search").value.toLowerCase(),set=$("set").value,type=$("type").value,cards=catalog.cards.filter(c=>inView(c)&&(!set||c.fields.set===set)&&(!type||c.fields.type===type)&&`${c.fields.name||"Unnamed card"} ${JSON.stringify(c.fields)}`.toLowerCase().includes(query));
  $("cards").replaceChildren();const groups=new Map();for(const card of cards){const name=card.fields.set||"";if(!groups.has(name))groups.set(name,[]);groups.get(name).push(card);}
  for(const[setName,entries]of[...groups].sort(([a],[b])=>a.localeCompare(b))){const archived=view==="archive",group=el("section",undefined,"set-group"),grid=el(archived?"ul":"div",undefined,archived?"archive-list":"public-grid");group.append(el("h2",setName||"No set","set-heading"),grid);$("cards").append(group);
@@ -94,8 +95,8 @@ async function refreshCatalog(){
  })();
  try{return await catalogRequest;}finally{catalogRequest=null;}
 }
-function refreshQuietly(){if(catalog)refreshCatalog().catch(()=>{});}
-async function main(){await refreshCatalog();for(const id of["search","set","type"])$(id).addEventListener("input",render);}
+function refreshQuietly(){refreshCatalog().catch(()=>{});}
+async function main(){for(const id of["search","set","type"])$(id).addEventListener("input",render);await refreshCatalog();}
 window.addEventListener("focus",refreshQuietly);
 window.addEventListener("pageshow",event=>{if(event.persisted)refreshQuietly();});
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")refreshQuietly();});

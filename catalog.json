@@ -952,7 +952,7 @@
         "life": null,
         "name": "Giant Pelican",
         "power": "6",
-        "rules": null,
+        "rules": "Airborne\nMay carry one ally which loses Waterbound.",
         "set": "Baldassare's Travels",
         "type": null,
         "typeline": null,
