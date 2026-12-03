@@ -276,27 +276,6 @@
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605929744990329",
-      "fields": {
-        "air": null,
-        "cost": "2",
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Baron of Felbog",
-        "power": "2",
-        "rules": null,
-        "set": "Baldassare's Travels",
-        "type": "Minion",
-        "typeline": "Unique Beast raises them right",
-        "water": "1"
-      },
-      "id": "64a713d8-3419-4c5d-ad1e-727613f8b773",
-      "image_ids": [
-        "2533b7c9315624fe493fd065a905f0f7e3b34ebd1d19ac01bec428eee0dbaca1.png"
-      ]
-    },
-    {
       "discussion_url": "https://discord.com/channels/1319120227643949211/1577605963467460638",
       "fields": {
         "air": null,
@@ -975,72 +954,6 @@
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549944586240010",
-      "fields": {
-        "additional_fields": {},
-        "air": "1",
-        "cost": "2",
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Boundless Thought",
-        "power": null,
-        "rules": "Allied minions at affected sites are Unique and Airborne, and can't be disabled, immobile, or silenced.",
-        "set": "Baldassare's Travels",
-        "type": "Aura",
-        "typeline": "An Elite Aura of soaring fancy",
-        "water": null
-      },
-      "id": "99b46411-4d96-4430-9781-c66466c55016",
-      "image_ids": [
-        "303430e32bde4e0ded5416d1cbf6afc6ef1d0e9f1237ac046c3b032a32f0b283.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549906816794684",
-      "fields": {
-        "additional_fields": {},
-        "air": null,
-        "cost": "2",
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Treasure Map",
-        "power": null,
-        "rules": null,
-        "set": "Baldassare's Travels",
-        "type": null,
-        "typeline": null,
-        "water": null
-      },
-      "id": "65f289bf-3532-4282-9bad-85232bb5ef46",
-      "image_ids": [
-        "082cc188c7bc8d53336f064fc3dd9fd455cd108ac9861246387e9253808df76c.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549973233340506",
-      "fields": {
-        "additional_fields": {},
-        "air": "1",
-        "cost": "6",
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": "Giant Pelican",
-        "power": "6",
-        "rules": "Airborne\nMay carry one ally which loses Waterbound.",
-        "set": "Baldassare's Travels",
-        "type": null,
-        "typeline": null,
-        "water": null
-      },
-      "id": "b9affed0-8bb8-4657-87e0-d9f45b3becdc",
-      "image_ids": [
-        "dcd3f63e11f1b7b4d156324de6573a8bcbfc91bbd358d0aa26e51fe359a4e90d.png"
-      ]
-    },
-    {
       "discussion_url": "https://discord.com/channels/1319120227643949211/1576390979186065498",
       "fields": {
         "additional_fields": {},
@@ -1240,10 +1153,6 @@
       "url": "assets/06a675ec23f633b60820530566b545c1c96385fb935469fc988eaa5ebb6ec406.png"
     },
     {
-      "id": "082cc188c7bc8d53336f064fc3dd9fd455cd108ac9861246387e9253808df76c.png",
-      "url": "assets/082cc188c7bc8d53336f064fc3dd9fd455cd108ac9861246387e9253808df76c.png"
-    },
-    {
       "id": "0948154180a804b10c2eaab7dd7f7f8610404ed0da925df2f7376a0ce503907a.png",
       "url": "assets/0948154180a804b10c2eaab7dd7f7f8610404ed0da925df2f7376a0ce503907a.png"
     },
@@ -1272,10 +1181,6 @@
       "url": "assets/2413d9a99534a58346a38c0843b778170fbd3e82576e22e9658de84db6442af2.png"
     },
     {
-      "id": "2533b7c9315624fe493fd065a905f0f7e3b34ebd1d19ac01bec428eee0dbaca1.png",
-      "url": "assets/2533b7c9315624fe493fd065a905f0f7e3b34ebd1d19ac01bec428eee0dbaca1.png"
-    },
-    {
       "id": "294df9bf52babbaff42ce2572dc6f900cec97ae946b03d08520b30ff4a018392.png",
       "url": "assets/294df9bf52babbaff42ce2572dc6f900cec97ae946b03d08520b30ff4a018392.png"
     },
@@ -1294,10 +1199,6 @@
     {
       "id": "2f30e4ac2490729a75d08e037ebd581cbd8797f631f80293ed28ebf666d4cb73.png",
       "url": "assets/2f30e4ac2490729a75d08e037ebd581cbd8797f631f80293ed28ebf666d4cb73.png"
-    },
-    {
-      "id": "303430e32bde4e0ded5416d1cbf6afc6ef1d0e9f1237ac046c3b032a32f0b283.png",
-      "url": "assets/303430e32bde4e0ded5416d1cbf6afc6ef1d0e9f1237ac046c3b032a32f0b283.png"
     },
     {
       "id": "33e697d51e4fe872ae716a4a7018a043e5c4ee49b8bb632029165c6ef5f6816b.png",
@@ -1490,10 +1391,6 @@
     {
       "id": "d19765d1f91a7ea129c69f578c6e97ceb7bfa4149965c202d7a8fdc11065afdc.png",
       "url": "assets/d19765d1f91a7ea129c69f578c6e97ceb7bfa4149965c202d7a8fdc11065afdc.png"
-    },
-    {
-      "id": "dcd3f63e11f1b7b4d156324de6573a8bcbfc91bbd358d0aa26e51fe359a4e90d.png",
-      "url": "assets/dcd3f63e11f1b7b4d156324de6573a8bcbfc91bbd358d0aa26e51fe359a4e90d.png"
     },
     {
       "id": "de54fec1ae46c7bbc000d2a8de9183b7c7c46d5cb9e8d499595c05baa82b87c9.png",
