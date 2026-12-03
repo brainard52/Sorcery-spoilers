@@ -35,11 +35,11 @@ function fit(frame){
   image.style.transform=`translate(-50%,-50%) rotate(${rotation}deg)`;
 }
 function fitAll(){document.querySelectorAll(".image-frame").forEach(fit);}
-function photo(card,id,{lazy=true}={}){
+function photo(card,id,{lazy=true,full=false}={}){
   const frame=node("span",undefined,"image-frame");frame.dataset.rotation=String(card.image_rotations?.[id]||0);
   const asset=imageMap[id];
   if(asset){
-    const image=node("img");image.alt=title(card);image.src=asset.url;image.loading=lazy?"lazy":"eager";image.decoding="async";
+    const image=node("img");image.alt=title(card);image.src=full?asset.url:(asset.thumbnail_url||asset.url);image.loading=lazy?"lazy":"eager";image.decoding="async";
     image.addEventListener("load",()=>fit(frame));image.addEventListener("error",()=>{frame.replaceChildren(node("span","Image unavailable","unavailable"));});frame.append(image);
   }else frame.append(node("span","No image","unavailable"));
   return frame;
@@ -139,7 +139,7 @@ function renderFields(){
 }
 function renderImages(){
   const card=selectedCard,total=card.image_ids.length,id=card.image_ids[imageIndex],asset=imageMap[id],stage=$("large-photo");
-  stage.replaceChildren(photo(card,id,{lazy:false}));
+  stage.replaceChildren(photo(card,id,{lazy:false,full:true}));
   $("large-original").href=asset?.url||"#";$("original-link").href=asset?.url||"#";$("original-link").hidden=!asset;
   $("image-position").textContent=total?`${imageIndex+1} / ${total} ${total===1?"image":"images"}`:"No image";
   $("previous-image").disabled=imageIndex===0;$("next-image").disabled=imageIndex>=total-1;
