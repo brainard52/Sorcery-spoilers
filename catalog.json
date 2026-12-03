@@ -1,6 +1,181 @@
 {
   "cards": [
     {
+      "fields": {
+        "air": null,
+        "cost": "2",
+        "damage_grids": [
+          {
+            "cells": [
+              [
+                {
+                  "marker": "none",
+                  "value": ""
+                },
+                {
+                  "marker": "none",
+                  "value": ""
+                },
+                {
+                  "marker": "dot",
+                  "value": ""
+                },
+                {
+                  "marker": "none",
+                  "value": ""
+                },
+                {
+                  "marker": "none",
+                  "value": ""
+                }
+              ],
+              [
+                {
+                  "marker": "none",
+                  "value": "X"
+                },
+                {
+                  "marker": "none",
+                  "value": ""
+                },
+                {
+                  "marker": "dot",
+                  "value": ""
+                },
+                {
+                  "marker": "none",
+                  "value": ""
+                },
+                {
+                  "marker": "none",
+                  "value": ""
+                }
+              ],
+              [
+                {
+                  "marker": "none",
+                  "value": ""
+                },
+                {
+                  "marker": "none",
+                  "value": ""
+                },
+                {
+                  "marker": "dot",
+                  "value": ""
+                },
+                {
+                  "marker": "none",
+                  "value": ""
+                },
+                {
+                  "marker": "none",
+                  "value": ""
+                }
+              ],
+              [
+                {
+                  "marker": "none",
+                  "value": ""
+                },
+                {
+                  "marker": "none",
+                  "value": ""
+                },
+                {
+                  "marker": "dot",
+                  "value": ""
+                },
+                {
+                  "marker": "none",
+                  "value": ""
+                },
+                {
+                  "marker": "none",
+                  "value": ""
+                }
+              ]
+            ],
+            "label": ""
+          }
+        ],
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Treasure Map",
+        "power": null,
+        "rules": "Banish while at the spot marked X -> Conjure five Treasure tokens. ",
+        "set": "Baldassare's Travels",
+        "type": "Artifact",
+        "typeline": "An Exceptional Document ???",
+        "water": null
+      },
+      "id": "488f99eb-bc00-4eb8-9989-28dcf9dbf16a",
+      "image_ids": [
+        "b8b36abb2262048a28dca5bd66be72198217b3e9b03fdb80c4698653997cc547.png"
+      ]
+    },
+    {
+      "fields": {
+        "air": "1",
+        "cost": "6",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Giant Pelican",
+        "power": "6",
+        "rules": "Airborne\nMay carry one ally which loses Waterbound.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "An Elite Beast ???",
+        "water": null
+      },
+      "id": "b0e6be2a-c420-4a64-b780-2a57ff8c8464",
+      "image_ids": [
+        "a1eb405d57fdfbec2398886d19730828c968269c4f4d2d65bc3b7834cfc14366.png"
+      ]
+    },
+    {
+      "fields": {
+        "air": "1",
+        "cost": "2",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Boundless Thought",
+        "power": null,
+        "rules": "Allied minions at affected sites are Unique and Airborne, and can't be disabled, immobile, or silenced.",
+        "set": "Baldassare's Travels",
+        "type": "Aura",
+        "typeline": "An Elite Aura of soaring fancy",
+        "water": null
+      },
+      "id": "4b357b0c-4c01-4156-845e-e66e9b6479ac",
+      "image_ids": [
+        "303430e32bde4e0ded5416d1cbf6afc6ef1d0e9f1237ac046c3b032a32f0b283.png"
+      ]
+    },
+    {
+      "fields": {
+        "air": null,
+        "cost": "2",
+        "earth": null,
+        "fire": null,
+        "life": null,
+        "name": "Baron of Felbog",
+        "power": "2",
+        "rules": "Submerge\nOnce per turn, the Baron may transform all allied Frogs at nearby sites into Frog Men from your collection and teach them Submerge.",
+        "set": "Baldassare's Travels",
+        "type": "Minion",
+        "typeline": "A Unique Beast raises them right",
+        "water": "1"
+      },
+      "id": "7cf9de5b-4b8f-4bc6-8ead-3a643f856c48",
+      "image_ids": [
+        "2533b7c9315624fe493fd065a905f0f7e3b34ebd1d19ac01bec428eee0dbaca1.png"
+      ]
+    },
+    {
       "discussion_url": "https://discord.com/channels/1319120227643949211/1577606288332824616",
       "fields": {
         "air": null,
@@ -1190,6 +1365,11 @@
       "url": "assets/webp-v1/full/2413d9a99534a58346a38c0843b778170fbd3e82576e22e9658de84db6442af2.webp"
     },
     {
+      "id": "2533b7c9315624fe493fd065a905f0f7e3b34ebd1d19ac01bec428eee0dbaca1.png",
+      "thumbnail_url": "assets/webp-v1/thumbnail/2533b7c9315624fe493fd065a905f0f7e3b34ebd1d19ac01bec428eee0dbaca1.webp",
+      "url": "assets/webp-v1/full/2533b7c9315624fe493fd065a905f0f7e3b34ebd1d19ac01bec428eee0dbaca1.webp"
+    },
+    {
       "id": "294df9bf52babbaff42ce2572dc6f900cec97ae946b03d08520b30ff4a018392.png",
       "thumbnail_url": "assets/webp-v1/thumbnail/294df9bf52babbaff42ce2572dc6f900cec97ae946b03d08520b30ff4a018392.webp",
       "url": "assets/webp-v1/full/294df9bf52babbaff42ce2572dc6f900cec97ae946b03d08520b30ff4a018392.webp"
@@ -1213,6 +1393,11 @@
       "id": "2f30e4ac2490729a75d08e037ebd581cbd8797f631f80293ed28ebf666d4cb73.png",
       "thumbnail_url": "assets/webp-v1/thumbnail/2f30e4ac2490729a75d08e037ebd581cbd8797f631f80293ed28ebf666d4cb73.webp",
       "url": "assets/webp-v1/full/2f30e4ac2490729a75d08e037ebd581cbd8797f631f80293ed28ebf666d4cb73.webp"
+    },
+    {
+      "id": "303430e32bde4e0ded5416d1cbf6afc6ef1d0e9f1237ac046c3b032a32f0b283.png",
+      "thumbnail_url": "assets/webp-v1/thumbnail/303430e32bde4e0ded5416d1cbf6afc6ef1d0e9f1237ac046c3b032a32f0b283.webp",
+      "url": "assets/webp-v1/full/303430e32bde4e0ded5416d1cbf6afc6ef1d0e9f1237ac046c3b032a32f0b283.webp"
     },
     {
       "id": "33e697d51e4fe872ae716a4a7018a043e5c4ee49b8bb632029165c6ef5f6816b.png",
@@ -1410,6 +1595,11 @@
       "url": "assets/webp-v1/full/a1dc00ce559a8578dbae2010bf164aff22e42108e6e6bb0fc2945f52bf46abba.webp"
     },
     {
+      "id": "a1eb405d57fdfbec2398886d19730828c968269c4f4d2d65bc3b7834cfc14366.png",
+      "thumbnail_url": "assets/webp-v1/thumbnail/a1eb405d57fdfbec2398886d19730828c968269c4f4d2d65bc3b7834cfc14366.webp",
+      "url": "assets/webp-v1/full/a1eb405d57fdfbec2398886d19730828c968269c4f4d2d65bc3b7834cfc14366.webp"
+    },
+    {
       "id": "a5488361b781e4b449ff1f7c43a690c1c951361102c19fa43d11eef1a38d5d63.png",
       "thumbnail_url": "assets/webp-v1/thumbnail/a5488361b781e4b449ff1f7c43a690c1c951361102c19fa43d11eef1a38d5d63.webp",
       "url": "assets/webp-v1/full/a5488361b781e4b449ff1f7c43a690c1c951361102c19fa43d11eef1a38d5d63.webp"
@@ -1443,6 +1633,11 @@
       "id": "b7bc44df34d69eb2c3c12bad0aac3b0e7c3493a69a065381c1a03d1989bb65d0.png",
       "thumbnail_url": "assets/webp-v1/thumbnail/b7bc44df34d69eb2c3c12bad0aac3b0e7c3493a69a065381c1a03d1989bb65d0.webp",
       "url": "assets/webp-v1/full/b7bc44df34d69eb2c3c12bad0aac3b0e7c3493a69a065381c1a03d1989bb65d0.webp"
+    },
+    {
+      "id": "b8b36abb2262048a28dca5bd66be72198217b3e9b03fdb80c4698653997cc547.png",
+      "thumbnail_url": "assets/webp-v1/thumbnail/b8b36abb2262048a28dca5bd66be72198217b3e9b03fdb80c4698653997cc547.webp",
+      "url": "assets/webp-v1/full/b8b36abb2262048a28dca5bd66be72198217b3e9b03fdb80c4698653997cc547.webp"
     },
     {
       "id": "b9d51da9d024dfb9a4bc5b3eff2c774d24a671ef6972489a0380c5b53e589a5a.png",
