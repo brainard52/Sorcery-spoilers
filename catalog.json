@@ -497,27 +497,6 @@
       ]
     },
     {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577605907133767824",
-      "fields": {
-        "air": null,
-        "cost": null,
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": null,
-        "power": null,
-        "rules": null,
-        "set": "Baldassare's Travels",
-        "type": null,
-        "typeline": null,
-        "water": null
-      },
-      "id": "41c30392-60ea-4e54-9086-4e8cddf527a2",
-      "image_ids": [
-        "b9d51da9d024dfb9a4bc5b3eff2c774d24a671ef6972489a0380c5b53e589a5a.png"
-      ]
-    },
-    {
       "discussion_url": "https://discord.com/channels/1319120227643949211/1577605921343799326",
       "fields": {
         "air": "1",
@@ -953,28 +932,6 @@
       "id": "cdd877ab-0b6b-4d3a-abdb-0d4ca9d31451",
       "image_ids": [
         "031cdd861acc785566f57667d388f3dca199832a0b74fac1836280574654f914.png"
-      ]
-    },
-    {
-      "discussion_url": "https://discord.com/channels/1319120227643949211/1577549956397408398",
-      "fields": {
-        "additional_fields": {},
-        "air": "1",
-        "cost": null,
-        "earth": null,
-        "fire": null,
-        "life": null,
-        "name": null,
-        "power": null,
-        "rules": null,
-        "set": "Baldassare's Travels",
-        "type": null,
-        "typeline": null,
-        "water": null
-      },
-      "id": "a950b0d6-f634-44d5-b490-132765cdba1e",
-      "image_ids": [
-        "9cf7fa895a9ba1ea7c8ed012f525b000b2ef9fe22636637cb482f337779280f8.png"
       ]
     },
     {
@@ -1589,11 +1546,6 @@
       "url": "assets/webp-v1/full/97d49b56c13620f0b64f62d83a57b3269e6aa821f7fe1569c1c1b446dd422fd9.webp"
     },
     {
-      "id": "9cf7fa895a9ba1ea7c8ed012f525b000b2ef9fe22636637cb482f337779280f8.png",
-      "thumbnail_url": "assets/webp-v1/thumbnail/9cf7fa895a9ba1ea7c8ed012f525b000b2ef9fe22636637cb482f337779280f8.webp",
-      "url": "assets/webp-v1/full/9cf7fa895a9ba1ea7c8ed012f525b000b2ef9fe22636637cb482f337779280f8.webp"
-    },
-    {
       "id": "a1dc00ce559a8578dbae2010bf164aff22e42108e6e6bb0fc2945f52bf46abba.png",
       "thumbnail_url": "assets/webp-v1/thumbnail/a1dc00ce559a8578dbae2010bf164aff22e42108e6e6bb0fc2945f52bf46abba.webp",
       "url": "assets/webp-v1/full/a1dc00ce559a8578dbae2010bf164aff22e42108e6e6bb0fc2945f52bf46abba.webp"
@@ -1642,11 +1594,6 @@
       "id": "b8b36abb2262048a28dca5bd66be72198217b3e9b03fdb80c4698653997cc547.png",
       "thumbnail_url": "assets/webp-v1/thumbnail/b8b36abb2262048a28dca5bd66be72198217b3e9b03fdb80c4698653997cc547.webp",
       "url": "assets/webp-v1/full/b8b36abb2262048a28dca5bd66be72198217b3e9b03fdb80c4698653997cc547.webp"
-    },
-    {
-      "id": "b9d51da9d024dfb9a4bc5b3eff2c774d24a671ef6972489a0380c5b53e589a5a.png",
-      "thumbnail_url": "assets/webp-v1/thumbnail/b9d51da9d024dfb9a4bc5b3eff2c774d24a671ef6972489a0380c5b53e589a5a.webp",
-      "url": "assets/webp-v1/full/b9d51da9d024dfb9a4bc5b3eff2c774d24a671ef6972489a0380c5b53e589a5a.webp"
     },
     {
       "id": "d19765d1f91a7ea129c69f578c6e97ceb7bfa4149965c202d7a8fdc11065afdc.png",
