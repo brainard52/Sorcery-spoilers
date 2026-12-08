@@ -15,14 +15,21 @@ let view=document.body.dataset.view==="archive"?"archive":"current",layout="grid
 let previousFocus=null,previousScroll=0,routeClosing=false,openedWithPush=false,toastTimer;
 const expandedSets=new Set();
 const filterState={search:"",set:"",type:"",sort:"name"};
+const initialPagePath=location.pathname;
+const siteRoot=new URL('.',document.currentScript.src);
 
 function cardHash(card=null,index=0){
   const parameters=new URLSearchParams({view});
   if(card){parameters.set("card",card.id);if(index>0)parameters.set("image",String(index+1));}
   return "#"+parameters.toString();
 }
+function cardURL(card,index=0){
+  const url=card?.share_url?new URL(card.share_url,siteRoot):card?new URL(location.href):new URL(view==='archive'?'archive.html':'./',siteRoot);
+  url.hash=card?.share_url?(index>0?new URLSearchParams({image:String(index+1)}).toString():''):cardHash(card,index);
+  return url;
+}
 function setCardURL(card,index,push){
-  const url=new URL(location.href);url.hash=cardHash(card,index);
+  const url=cardURL(card,index);
   history[push?"pushState":"replaceState"](push?{reader:true}:history.state,"",url);
 }
 function tell(message){clearTimeout(toastTimer);($("reader").open?$("reader"):document.body).append($("toast"));$("toast").textContent=message;$("toast").hidden=false;toastTimer=setTimeout(()=>{$("toast").hidden=true;},2800);}
@@ -39,7 +46,7 @@ function photo(card,id,{lazy=true,full=false}={}){
   const frame=node("span",undefined,"image-frame");frame.dataset.rotation=String(card.image_rotations?.[id]||0);
   const asset=imageMap[id];
   if(asset){
-    const image=node("img");image.alt=title(card);image.src=full?asset.url:(asset.thumbnail_url||asset.url);image.loading=lazy?"lazy":"eager";image.decoding="async";
+    const image=node("img");image.alt=title(card);image.src=new URL(full?asset.url:(asset.thumbnail_url||asset.url),siteRoot).href;image.loading=lazy?"lazy":"eager";image.decoding="async";
     image.addEventListener("load",()=>fit(frame));image.addEventListener("error",()=>{frame.replaceChildren(node("span","Image unavailable","unavailable"));});frame.append(image);
   }else frame.append(node("span","No image","unavailable"));
   return frame;
@@ -59,7 +66,7 @@ function discussion(card,className="card-discussion"){
   const link=node("a","Forum discussion",className);link.href=card.discussion_url;link.target="_blank";link.rel="noopener noreferrer";return link;
 }
 function cardLink(card,className){
-  const link=node("a",undefined,className);link.href=cardHash(card);link.dataset.cardId=card.id;link.setAttribute("aria-label",`View ${title(card)}`);
+  const link=node("a",undefined,className);link.href=cardURL(card).href;link.dataset.cardId=card.id;link.setAttribute("aria-label",`View ${title(card)}`);
   link.addEventListener("click",event=>{if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();openCard(card,{push:true});});
   return link;
 }
@@ -139,7 +146,7 @@ function renderFields(){
 function renderImages(){
   const card=selectedCard,total=card.image_ids.length,id=card.image_ids[imageIndex],asset=imageMap[id],stage=$("large-photo");
   stage.replaceChildren(photo(card,id,{lazy:false,full:true}));
-  $("large-original").href=asset?.url||"#";$("original-link").href=asset?.url||"#";$("original-link").hidden=!asset;
+  $("large-original").href=asset?new URL(asset.url,siteRoot).href:'#';$("original-link").href=asset?new URL(asset.url,siteRoot).href:'#';$("original-link").hidden=!asset;
   $("image-position").textContent=total?`${imageIndex+1} / ${total} ${total===1?"image":"images"}`:"No image";
   $("previous-image").disabled=imageIndex===0;$("next-image").disabled=imageIndex>=total-1;
   $("previous-image").hidden=total<=1;$("next-image").hidden=total<=1;
@@ -183,21 +190,29 @@ function restoreFilterControls(){
   return restored;
 }
 function syncRoute(){
-  if(location.hash==="#archive"){location.replace("archive.html");return;}
+  if(location.hash==="#archive"){location.replace(new URL('archive.html',siteRoot).href);return;}
   setNavigationOpen(false);
   // History traversal can restore old form values after the owner has typed.
   // Keep the current filters authoritative across menu and reader navigation.
   const restoredFilters=restoreFilterControls();
-  const parameters=new URLSearchParams(location.hash.slice(1)),next=parameters.has("view")?(parameters.get("view")==="archive"?"archive":"current"):(document.body.dataset.view==="archive"?"archive":"current");
+  const parameters=new URLSearchParams(location.hash.slice(1));
+  const pathCard=catalog?.cards.find(card=>card.share_url&&new URL(card.share_url,siteRoot).pathname===location.pathname);
+  const requested=parameters.get("card")||pathCard?.id||(location.pathname===initialPagePath&&!parameters.has('view')?document.body.dataset.card:null);
+  const matches=requested?catalog?.cards.filter(card=>card.id.startsWith(requested))||[]:[];
+  const exact=matches.find(card=>card.id===requested);
+  const id=exact?.id||(matches.length===1?matches[0].id:requested);
+  const next=parameters.has('view')?(parameters.get('view')==='archive'?'archive':'current'):id?(catalogs.archive.cards.some(card=>card.id===id)?'archive':'current'):(location.pathname.endsWith('/archive.html')?'archive':'current');
   if(next!==view){view=next;populateFilters();render();if(!$("reader").open)window.scrollTo(0,0);}
   else if(restoredFilters)render();
-  const id=parameters.get("card"),card=catalogs[view].cards.find(item=>item.id===id);
-  if(card)openCard(card,{index:Math.max(0,Number(parameters.get("image")||1)-1),fromRoute:true});
+  const card=catalogs[view].cards.find(item=>item.id===id);
+  if(card){openCard(card,{index:Math.max(0,Number(parameters.get("image")||1)-1),fromRoute:true});if(card.share_url)setCardURL(card,imageIndex,false);}
   else if($("reader").open){routeClosing=true;$("reader").close();}
   else document.title=`${view==="archive"?"Archive — ":""}Sorcery Spoilers`;
-  if(id&&!card)tell("This card is no longer available.");
+  if(id&&!card)tell(matches.length>1&&!exact?'This card link is ambiguous. Use its full card ID.':"This card is no longer available.");
 }
 async function start(){
+  // History can move this document from a card directory to the catalog root.
+  for(const link of document.querySelectorAll('.site-header a[href]'))link.href=link.href;
   history.scrollRestoration="manual";
   $("navigation-toggle").addEventListener("click",()=>setNavigationOpen($("header-links").hidden));
   $("navigation-toggle").addEventListener("keydown",event=>{if(event.key==="ArrowDown"){event.preventDefault();setNavigationOpen(true);$("header-links").querySelector("a").focus();}});
@@ -212,17 +227,17 @@ async function start(){
   $("close-reader").addEventListener("click",()=>$("reader").close());
   $("previous-card").addEventListener("click",()=>navigateCard(-1));$("next-card").addEventListener("click",()=>navigateCard(1));
   $("previous-image").addEventListener("click",()=>selectImage(imageIndex-1));$("next-image").addEventListener("click",()=>selectImage(imageIndex+1));
-  $("copy-link").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(location.href);tell("Card link copied");}catch{tell("Copy this card's link from the address bar.");}});
+  $("copy-link").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(cardURL(selectedCard,imageIndex).href);tell("Card link copied");}catch{tell("Copy this card's link from the address bar.");}});
   $("reader").addEventListener("keydown",event=>{if(event.key==="ArrowLeft"&&imageIndex>0){event.preventDefault();selectImage(imageIndex-1);}if(event.key==="ArrowRight"&&selectedCard&&imageIndex<selectedCard.image_ids.length-1){event.preventDefault();selectImage(imageIndex+1);}});
   $("reader").addEventListener("click",event=>{if(event.target===$("reader")){const bounds=$("reader").getBoundingClientRect();if(event.clientX<bounds.left||event.clientX>bounds.right||event.clientY<bounds.top||event.clientY>bounds.bottom)$("reader").close();}});
   $("reader").addEventListener("close",()=>{
     document.body.classList.remove("reader-open");document.body.style.top="";window.scrollTo(0,previousScroll);previousFocus?.focus({preventScroll:true});selectedCard=null;
     document.title=`${view==="archive"?"Archive — ":""}Sorcery Spoilers`;
     if(routeClosing){routeClosing=false;return;}
-    if(openedWithPush)history.back();else history.replaceState({reader:false},"",cardHash());
+    if(openedWithPush)history.back();else setCardURL(null,0,false);
   });
   window.addEventListener("hashchange",syncRoute);
-  window.addEventListener("popstate",()=>requestAnimationFrame(()=>{if(restoreFilterControls())render();}));
+  window.addEventListener("popstate",()=>requestAnimationFrame(syncRoute));
   window.addEventListener("resize",()=>requestAnimationFrame(fitAll));
   new ResizeObserver(()=>{document.documentElement.style.setProperty("--topbar-height",`${$("topbar").offsetHeight}px`);requestAnimationFrame(fitAll);}).observe($("topbar"));
   await refreshCatalog();
@@ -230,7 +245,7 @@ async function start(){
 async function refreshCatalog(){
   if(catalogRequest)return catalogRequest;
   catalogRequest=(async()=>{
-    const response=await fetch("catalog.json",{cache:"no-store"});
+    const response=await fetch(new URL('catalog.json',siteRoot),{cache:"no-store"});
     if(!response.ok)throw new Error("Could not load cards.");
     const next=await response.json();
     if(next.schema_version!==1||!Array.isArray(next.cards)||!Array.isArray(next.images)||!Array.isArray(next.sets))throw new Error("This catalog version is not supported.");

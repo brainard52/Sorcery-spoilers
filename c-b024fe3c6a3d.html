@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Baldassare&#x27;s Travels">
+  <title>Ziggurat ??? — Sorcery Spoilers</title>
+  <link rel="preload" href="fonts/FantaisieArtistique.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preload" href="fonts/Cambria-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css?v=b118e3230fa3">
+  <link rel="stylesheet" href="public.css?v=22a60e5e4ac9">
+  <link rel="stylesheet" href="damage-grids.css?v=c2c150f183fb">
+  <script src="damage-grids.js?v=ce419175310d" defer></script>
+  <script src="public.js?v=82e14b08e438" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sorcery Spoilers">
+  <meta property="og:title" content="Ziggurat ???">
+  <meta property="og:description" content="Baldassare&#x27;s Travels">
+  <meta property="og:url" content="https://sorceryspoilers.com/d110e722/">
+  <meta property="og:image" content="https://sorceryspoilers.com/assets/webp-v1/full/1ea6952174ee30cbaccb057299beab1c9d1c29883a63680735fbd862ca1d2abb.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="587">
+  <meta property="og:image:height" content="357">
+  <meta property="og:image:alt" content="Ziggurat ???">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://sorceryspoilers.com/d110e722/">
+</head>
+<body data-card="d110e722-47e2-4fe3-be72-f7ac35283186" data-view="current">
+  <div class="topbar" id="topbar">
+    <header class="site-header">
+      <h1><a href="./">Sorcery Spoilers</a></h1>
+      <button id="navigation-toggle" class="navigation-toggle" aria-label="Open navigation menu" aria-controls="header-links" aria-expanded="false"><span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span></button>
+      <nav id="header-links" class="header-links" aria-label="Catalog pages" hidden>
+        <a href="./" id="current-link" aria-current="page">Current spoilers</a>
+        <a href="archive.html" id="archive-link">Archive</a>
+        <a class="community-link" id="community-link" href="https://discord.com/channels/1319120227643949211/1576312827096858674/1576312827096858674" target="_blank" rel="noopener noreferrer"><img src="discord.svg" width="18" height="18" alt="" aria-hidden="true">Discuss on Sorcerer's Summit</a>
+      </nav>
+    </header>
+  </div>
+  <main id="main">
+    <section class="browse-toolbar" aria-label="Browse spoilers">
+      <div class="search-row">
+        <label class="search-label"><span class="sr-only">Search by card name or rules</span><input id="search" type="search" placeholder="Search cards or rules" autocomplete="off"></label>
+        <button id="filters-toggle" aria-controls="filters-panel" aria-expanded="false">Filters</button>
+        <div id="filters-panel" class="filters-panel">
+          <label>Set<select id="set"><option value="">All sets</option></select></label>
+          <label>Type<select id="type"><option value="">All types</option></select></label>
+          <button id="clear-filters" type="button">Clear</button>
+        </div>
+      </div>
+      <div class="browse-options">
+        <p id="result-count" role="status" aria-live="polite">Loading cards…</p>
+        <label class="sort-label"><span class="sr-only">Sort cards</span><select id="sort" aria-label="Sort cards"><option value="name">Name A–Z</option><option value="newest">Newest first</option></select></label>
+        <div class="view-switch" role="group" aria-label="Card layout"><button id="grid-view" aria-pressed="true">Grid</button><button id="reading-view" aria-pressed="false">Read</button></div>
+      </div>
+    </section>
+    <p class="archive-note" id="archive-note" hidden>Expand a released set to browse its cards.</p>
+    <div id="cards" class="cards-grid"></div>
+    <div id="empty" class="empty" hidden><p>No cards match these filters.</p><button id="empty-clear">Clear filters</button></div>
+  </main>
+  <footer class="site-footer">Unofficial Sorcery: Contested Realm card catalog.</footer>
+  <dialog id="reader" aria-labelledby="reader-title">
+    <header class="reader-header">
+      <div><h2 id="reader-title"></h2><p id="reader-set"></p></div>
+      <div class="reader-actions"><button id="copy-link">Copy link</button><button id="close-reader" aria-label="Close card details">Close</button></div>
+    </header>
+    <div class="reader-scroll" id="reader-scroll">
+      <div class="reader-layout">
+        <section class="reader-gallery" aria-label="Card images">
+          <a id="large-original" class="photo-stage" target="_blank" rel="noopener"><span id="large-photo" class="image-frame"></span></a>
+          <div class="image-navigation"><button id="previous-image" aria-label="Previous image">←</button><span id="image-position" role="status"></span><a id="original-link" target="_blank" rel="noopener">Open full-size</a><button id="next-image" aria-label="Next image">→</button></div>
+          <div id="image-thumbnails" class="image-thumbnails" aria-label="Choose card image"></div>
+        </section>
+        <section id="reader-fields" class="reader-fields" aria-label="Card details"></section>
+      </div>
+    </div>
+    <footer class="reader-navigation"><button id="previous-card">← Previous card</button><span id="card-position" role="status"></span><button id="next-card">Next card →</button></footer>
+  </dialog>
+  <p id="toast" role="status" aria-live="polite" hidden></p>
+</body>
+</html>

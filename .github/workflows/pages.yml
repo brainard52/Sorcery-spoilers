@@ -30,6 +30,15 @@ jobs:
           mkdir _site
           cp index.html archive.html public.js public.css style.css damage-grids.js damage-grids.css fonts.css discord.svg catalog.json .nojekyll _site/
           cp -R review fonts _site/
+          for page in c-*.html card-*.html; do
+            if [[ "$page" =~ ^(c-[a-f0-9]{12}|card-[a-f0-9]{64})\.html$ ]] && [ -f "$page" ]; then cp "$page" _site/; fi
+          done
+          for card in */; do
+            if [[ "$card" =~ ^[a-f0-9]{8}/$ ]] && [ -f "${card}index.html" ]; then
+              mkdir "_site/$card"
+              cp "${card}index.html" "_site/$card"
+            fi
+          done
           if [ -f CNAME ]; then cp CNAME _site/; fi
           if [ -d assets ]; then cp -R assets _site/; fi
       - name: Upload website
