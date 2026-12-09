@@ -1,6 +1,28 @@
 {
   "cards": [
     {
+      "discussion_url": "https://discord.com/channels/1319120227643949211/1580032190740304012",
+      "fields": {
+        "air": null,
+        "cost": null,
+        "earth": null,
+        "fire": null,
+        "life": "20",
+        "name": "Seeker",
+        "power": "1",
+        "rules": "Tap → Play or draw a site.\nDifferently-marked Treasure Maps count as having different names when building your Spellbook, and each gives the bearer Movement +1.",
+        "set": "Baldassare's Travels",
+        "type": "Avatar",
+        "typeline": "Nothing is beyond your Avatar's reach",
+        "water": null
+      },
+      "id": "0835e1bb-b781-4f7f-a341-e54a01b2d09c",
+      "image_ids": [
+        "cd6dfa66b5313f2ee9ee96a4e3dc02e2fafc7c66648df28436aca23044ed877c.png"
+      ],
+      "share_url": "0835e1bb/"
+    },
+    {
       "discussion_url": "https://discord.com/channels/1319120227643949211/1577948282590859287",
       "fields": {
         "air": null,
@@ -1646,6 +1668,11 @@
       "id": "b8b36abb2262048a28dca5bd66be72198217b3e9b03fdb80c4698653997cc547.png",
       "thumbnail_url": "assets/webp-v1/thumbnail/b8b36abb2262048a28dca5bd66be72198217b3e9b03fdb80c4698653997cc547.webp",
       "url": "assets/webp-v1/full/b8b36abb2262048a28dca5bd66be72198217b3e9b03fdb80c4698653997cc547.webp"
+    },
+    {
+      "id": "cd6dfa66b5313f2ee9ee96a4e3dc02e2fafc7c66648df28436aca23044ed877c.png",
+      "thumbnail_url": "assets/webp-v1/thumbnail/cd6dfa66b5313f2ee9ee96a4e3dc02e2fafc7c66648df28436aca23044ed877c.webp",
+      "url": "assets/webp-v1/full/cd6dfa66b5313f2ee9ee96a4e3dc02e2fafc7c66648df28436aca23044ed877c.webp"
     },
     {
       "id": "d19765d1f91a7ea129c69f578c6e97ceb7bfa4149965c202d7a8fdc11065afdc.png",
